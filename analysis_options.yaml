@@ -1,0 +1,11 @@
+# 静态分析配置。
+# 目标：保持 `dart analyze` 零告警，满足 pub.dev 静态分析评分要求。
+# 说明：示例代码使用 print 输出调试日志，故未启用 flutter_lints
+#      （会触发大量 avoid_print 等 lint）。如需更严格规范，可引入官方
+#      lint 集（dev_dependencies 加 flutter_lints，并 include 之）后逐步整改。
+analyzer:
+  exclude:
+    - build/**
+    - example/build/**
+    - example/ios/Pods/**
+    - example/ios/Flutter/ephemeral/**

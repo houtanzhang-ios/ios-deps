@@ -1,0 +1,40 @@
+# pub 发布排除清单。
+# 注意：存在 .pubignore 时，pub 以本文件为准（不再读取 .gitignore），
+#      因此下面先把 .gitignore 的规则原样包含进来，作为其超集。
+# 本清单只影响 `dart pub publish` 的打包内容，不影响 git 仓库本身。
+
+# —— 来自 .gitignore 的规则（超集，勿删）——
+.DS_Store
+.dart_tool/
+.packages
+.pub/
+build/
+.idea/
+*.iml
+.build/
+.swiftpm/
+
+# —— iOS 原始 framework：仅 tool/build_ios_xcframeworks.py 的构建输入，使用方运行时无需 ——
+# 运行时依赖的是 ios/flutter_alibc/Frameworks/*.xcframework（下面未排除）。
+ios/Source/framework/
+
+# —— Gradle / Android 构建产物与本地配置 ——
+android/.gradle/
+android/gradle/wrapper/gradle-wrapper/
+android/build/
+android/local.properties
+
+# —— example 构建产物与本地配置（示例源码保留）——
+example/build/
+example/.dart_tool/
+example/ios/Pods/
+example/ios/Flutter/ephemeral/
+example/android/.gradle/
+example/android/local.properties
+
+# —— 锁文件（package 不应发布）——
+pubspec.lock
+
+# —— 待确定原生库分发路线后，如需进一步瘦身可取消注释 ——
+# ios/flutter_alibc/Frameworks/
+# ohos/libs/*.tgz
