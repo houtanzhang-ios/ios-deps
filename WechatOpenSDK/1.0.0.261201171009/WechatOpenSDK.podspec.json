@@ -1,0 +1,20 @@
+{
+  "name": "WechatOpenSDK",
+  "version": "1.0.0.261201171009",
+  "summary": "WechatOpenSDK - 支付宝钱包WechatOpenSDK类库",
+  "homepage": "https://www.mpaas.com/",
+  "license": "MIT",
+  "authors": "mPaaS",
+  "platforms": {
+    "ios": "15.0"
+  },
+  "source": {
+    "http": "https://mpaas-ios.oss-cn-hangzhou.aliyuncs.com/mPaaS-SDK-Public/WechatOpenSDK/1_0_0_261201171009.tar.gz"
+  },
+  "vendored_frameworks": "WechatOpenSDK.xcframework",
+  "preserve_paths": "WechatOpenSDK.xcframework/*",
+  "requires_arc": true,
+  "xcconfig": {
+    "FRAMEWORK_SEARCH_PATHS": "$(PODS_ROOT)/WechatOpenSDK"
+  }
+}

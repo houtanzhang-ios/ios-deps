@@ -1,0 +1,29 @@
+{
+  "name": "MPMASDK",
+  "version": "1.0.0.261029163634",
+  "summary": "MPMASDK - 支付宝钱包MPMASDK类库",
+  "homepage": "https://www.mpaas.com/",
+  "license": "MIT",
+  "authors": "mPaaS",
+  "platforms": {
+    "ios": "5.0"
+  },
+  "source": {
+    "http": "https://mpaas-ios.oss-cn-hangzhou.aliyuncs.com/mPaaS-SDK-Public/MPMASDK/1_0_0_261029163634.tar.gz"
+  },
+  "vendored_frameworks": "MPMASDK.framework",
+  "resources": "MPMASDK.framework/*.bundle",
+  "preserve_paths": "MPMASDK.framework/*",
+  "requires_arc": true,
+  "dependencies": {
+    "APMobileNetwork": [],
+    "APMobileFramework": [],
+    "NetworkCtlService": [],
+    "MPStreamingRPCAdapter": [],
+    "AntCube": [],
+    "MPCubeAdapter": [],
+    "MPMarkDownAdapter": [],
+    "mPaas": [],
+    "APLog": []
+  }
+}

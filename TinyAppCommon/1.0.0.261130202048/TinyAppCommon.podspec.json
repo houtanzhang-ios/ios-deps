@@ -1,0 +1,32 @@
+{
+  "name": "TinyAppCommon",
+  "version": "1.0.0.261130202048",
+  "summary": "TinyAppCommon - 支付宝钱包TinyAppCommon类库",
+  "homepage": "https://www.mpaas.com/",
+  "license": "MIT",
+  "authors": "mPaaS",
+  "platforms": {
+    "ios": "15.0"
+  },
+  "source": {
+    "http": "https://mpaas-ios.oss-cn-hangzhou.aliyuncs.com/mPaaS-SDK-Public/TinyAppCommon/1_0_0_261130202048.tar.gz"
+  },
+  "vendored_frameworks": "TinyAppCommon.framework",
+  "resources": "TinyAppCommon.framework/*.bundle",
+  "preserve_paths": "TinyAppCommon.framework/*",
+  "requires_arc": true,
+  "xcconfig": {
+    "FRAMEWORK_SEARCH_PATHS": "$(PODS_ROOT)/TinyAppCommon"
+  },
+  "dependencies": {
+    "APMobileNetwork": [],
+    "APMobileFramework": [],
+    "Nebula": [],
+    "APMultimedia": [],
+    "APMVideo": [],
+    "NebulaTinyapp": [],
+    "NebulaConfig": [],
+    "mPaas": [],
+    "AntUI": []
+  }
+}

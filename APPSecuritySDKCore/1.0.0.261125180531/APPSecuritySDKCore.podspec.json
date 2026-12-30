@@ -1,0 +1,20 @@
+{
+  "name": "APPSecuritySDKCore",
+  "version": "1.0.0.261125180531",
+  "summary": "APPSecuritySDKCore - 支付宝钱包APPSecuritySDKCore类库",
+  "description": "* Detail about this framework.",
+  "homepage": "https://www.mpaas.com/",
+  "license": "MIT",
+  "authors": "mPaaS",
+  "platforms": {
+    "ios": "15.0"
+  },
+  "source": {
+    "http": "https://mpaas-ios.oss-cn-hangzhou.aliyuncs.com/mPaaS-SDK-Public/APPSecuritySDKCore/1_0_0_261125180531.tar.gz"
+  },
+  "vendored_frameworks": "APPSecuritySDKCore.xcframework",
+  "preserve_paths": "APPSecuritySDKCore.xcframework/**/*",
+  "libraries": "c++",
+  "header_dir": "APPSecuritySDK",
+  "requires_arc": true
+}

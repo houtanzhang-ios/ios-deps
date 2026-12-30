@@ -1,0 +1,22 @@
+{
+  "name": "TTTAttributedLabel",
+  "version": "1.0.0.261125163411",
+  "summary": "TTTAttributedLabel - 支付宝钱包TTTAttributedLabel类库",
+  "description": "* Detail about this framework.",
+  "homepage": "https://www.mpaas.com/",
+  "license": "MIT",
+  "authors": "mPaaS",
+  "platforms": {
+    "ios": "5.0"
+  },
+  "source": {
+    "http": "https://mpaas-ios.oss-cn-hangzhou.aliyuncs.com/mPaaS-SDK-Public/TTTAttributedLabel/1_0_0_261125163411.tar.gz"
+  },
+  "preserve_paths": "TTTAttributedLabel.xcframework/**/*",
+  "resources": "TTTAttributedLabel.xcframework/**/*.bundle",
+  "vendored_frameworks": "TTTAttributedLabel.xcframework",
+  "requires_arc": true,
+  "xcconfig": {
+    "FRAMEWORK_SEARCH_PATHS": "$(PODS_ROOT)/TTTAttributedLabel"
+  }
+}

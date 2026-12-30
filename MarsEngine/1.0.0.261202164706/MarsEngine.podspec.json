@@ -1,0 +1,30 @@
+{
+  "name": "MarsEngine",
+  "version": "1.0.0.261202164706",
+  "summary": "Native Mars animation engine from the 12.12.50 source baseline",
+  "homepage": "https://www.mpaas.com/",
+  "authors": "mPaaS",
+  "platforms": {
+    "ios": "15.0"
+  },
+  "vendored_frameworks": "**/MarsEngine.xcframework",
+  "libraries": [
+    "c++",
+    "z"
+  ],
+  "frameworks": [
+    "UIKit",
+    "OpenGLES",
+    "GLKit",
+    "CoreVideo",
+    "CoreMedia",
+    "CoreText",
+    "CoreGraphics",
+    "QuartzCore",
+    "AVFoundation"
+  ],
+  "source": {
+    "http": "https://mpaas-ios.oss-cn-hangzhou.aliyuncs.com/mPaaS-SDK-Public/MarsEngine/1_0_0_261202164706.tar.gz"
+  },
+  "license": "MIT"
+}

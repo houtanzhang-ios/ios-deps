@@ -1,0 +1,51 @@
+{
+  "name": "Paladin",
+  "version": "1.0.0.260512152840",
+  "summary": "Paladin - 支付宝钱包Paladin类库",
+  "description": "* Detail about this framework.",
+  "homepage": "https://www.mpaas.com/",
+  "license": "MIT",
+  "authors": "mPaaS",
+  "platforms": {
+    "ios": "5.0"
+  },
+  "source": {
+    "http": "https://mpaas-ios.oss-cn-hangzhou.aliyuncs.com/mPaaS-SDK-Public/Paladin/1_0_0_260512152840.tar.gz"
+  },
+  "preserve_paths": "Paladin.framework/*",
+  "resources": "Paladin.framework/*.bundle",
+  "dependencies": {
+    "APMobileFramework": [],
+    "AriverNebulaSDK": [],
+    "NebulaEngine": [],
+    "APLog": [],
+    "mPaas": [],
+    "AntUI": [],
+    "APMultimedia": [],
+    "MASSProxy": [],
+    "AriverRuntime": [],
+    "APCommonUI": [],
+    "AriverNebula": [],
+    "PaladinCore": [],
+    "AriverDebug": [],
+    "AntUIKit": [],
+    "AutoTracker": [],
+    "AriverConfig": [],
+    "APStorageCenter": [],
+    "APRemoteLogging": [],
+    "APMFile": [],
+    "APProtocolBuffers": [],
+    "AriverApp": [],
+    "AriverResource": [],
+    "MPDataCenter": [],
+    "AriverNebulaLogging": [],
+    "NebulaApp": [],
+    "uep": [],
+    "MPSafeDataCenter": []
+  },
+  "vendored_frameworks": "Paladin.framework",
+  "requires_arc": true,
+  "xcconfig": {
+    "FRAMEWORK_SEARCH_PATHS": "$(PODS_ROOT)/Paladin"
+  }
+}

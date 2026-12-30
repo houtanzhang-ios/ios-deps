@@ -1,0 +1,38 @@
+{
+  "name": "AriverAOMPFileManager",
+  "version": "1.0.0.261028163058",
+  "summary": "AriverAOMPFileManager - 支付宝钱包AriverAOMPFileManager类库",
+  "homepage": "https://www.mpaas.com/",
+  "license": "MIT",
+  "authors": "mPaaS",
+  "platforms": {
+    "ios": "5.0"
+  },
+  "source": {
+    "http": "https://mpaas-ios.oss-cn-hangzhou.aliyuncs.com/mPaaS-SDK-Public/AriverAOMPFileManager/1_0_0_261028163058.tar.gz"
+  },
+  "vendored_frameworks": "AriverAOMPFileManager.framework",
+  "resources": "AriverAOMPFileManager.framework/*.bundle",
+  "frameworks": "QuickLook",
+  "preserve_paths": "AriverAOMPFileManager.framework/*",
+  "requires_arc": true,
+  "dependencies": {
+    "AriverNebula": [],
+    "AriverNebulaSDK": [],
+    "AriverNebulaAppManager": [],
+    "AriverNebulaPoseidon": [],
+    "APMultimedia": [],
+    "APMobileFramework": [],
+    "AriverNebulaKernel": [],
+    "MPDataCenter": [],
+    "APConfig": [],
+    "APMobileNetwork": [],
+    "MASSProxy": [],
+    "AriverTinyAppCommon": [],
+    "AriverFileManager": [],
+    "mPaas": [],
+    "NBInside": [],
+    "APMVideo": [],
+    "APMVoiceManager": []
+  }
+}

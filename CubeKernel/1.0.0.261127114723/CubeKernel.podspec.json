@@ -1,0 +1,43 @@
+{
+  "name": "CubeKernel",
+  "version": "1.0.0.261127114723",
+  "summary": "卡片 1.0 iOS 渲染内核。",
+  "homepage": "https://www.mpaas.com/",
+  "license": "MIT",
+  "authors": "mPaaS",
+  "source": {
+    "http": "https://mpaas-ios.oss-cn-hangzhou.aliyuncs.com/mPaaS-SDK-Public/CubeKernel/1_0_0_261127114723.tar.gz",
+    "type": "tgz",
+    "sha256": "04220372f6228f6aa043cfade5f6727481af387cb415111e6131e18980c26752"
+  },
+  "platforms": {
+    "ios": "15.0"
+  },
+  "vendored_frameworks": "{Products/,}*.xcframework",
+  "resources": "{Products/,}CubeKit.bundle",
+  "dependencies": {
+    "CubeKernel_api": [
+      "= 1.0.0.261127113715"
+    ],
+    "antquickjs": [
+      "= 1.0.0.261126230253"
+    ]
+  },
+  "libraries": [
+    "c++",
+    "z",
+    "sqlite3"
+  ],
+  "frameworks": [
+    "Foundation",
+    "UIKit",
+    "CoreGraphics",
+    "CoreText",
+    "QuartzCore",
+    "ImageIO",
+    "JavaScriptCore"
+  ],
+  "user_target_xcconfig": {
+    "OTHER_LDFLAGS": "$(inherited) -ObjC -Wl,-dead_strip"
+  }
+}

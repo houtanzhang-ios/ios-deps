@@ -1,0 +1,41 @@
+{
+  "name": "MPCubeNativeAdapter",
+  "version": "1.0.0.261120001343",
+  "summary": "mPaaS APPX NativeDOM and page-level Cube rendering adapter",
+  "homepage": "https://www.mpaas.com/",
+  "authors": "mPaaS",
+  "platforms": {
+    "ios": "12.0"
+  },
+  "vendored_frameworks": [
+    "Products/MPCubeNativeAdapter.framework",
+    "MPCubeNativeAdapter.framework"
+  ],
+  "libraries": "c++",
+  "frameworks": [
+    "UIKit",
+    "WebKit",
+    "JavaScriptCore"
+  ],
+  "requires_arc": true,
+  "dependencies": {
+    "MPCubeNativeEngine": [],
+    "APLog": [],
+    "AriverKernel": [],
+    "AriverApp": [],
+    "AriverRuntime": [],
+    "AriverResource": []
+  },
+  "source": {
+    "http": "https://mpaas-ios.oss-cn-hangzhou.aliyuncs.com/mPaaS-SDK-Public/MPCubeNativeAdapter/1_0_0_261120001343.tar.gz"
+  },
+  "pod_target_xcconfig": {
+    "CLANG_CXX_LANGUAGE_STANDARD": "c++14",
+    "CLANG_ENABLE_MODULES": "NO",
+    "GCC_ENABLE_CPP_RTTI": "NO"
+  },
+  "user_target_xcconfig": {
+    "OTHER_LDFLAGS": "$(inherited) -ObjC"
+  },
+  "license": "MIT"
+}

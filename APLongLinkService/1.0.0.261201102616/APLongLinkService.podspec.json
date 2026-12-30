@@ -1,0 +1,30 @@
+{
+  "name": "APLongLinkService",
+  "version": "1.0.0.261201102616",
+  "summary": "APLongLinkService - 应用内长连接",
+  "description": "* 应用内长连接",
+  "homepage": "https://www.mpaas.com/",
+  "license": "MIT",
+  "authors": "mPaaS",
+  "platforms": {
+    "ios": "5.0"
+  },
+  "source": {
+    "http": "https://mpaas-ios.oss-cn-hangzhou.aliyuncs.com/mPaaS-SDK-Public/APLongLinkService/1_0_0_261201102616.tar.gz"
+  },
+  "preserve_paths": "APLongLinkService.xcframework/**/*",
+  "resources": "APLongLinkService.xcframework/**/*.bundle",
+  "dependencies": {
+    "APMobileNetwork": [],
+    "APProtocolBuffers": [],
+    "APLog": [],
+    "APBaseInterfaceAdapter": [],
+    "AntNetworkAdapter": [],
+    "MPDataCenter": []
+  },
+  "vendored_frameworks": "APLongLinkService.xcframework",
+  "requires_arc": true,
+  "xcconfig": {
+    "FRAMEWORK_SEARCH_PATHS": "$(PODS_ROOT)/APLongLinkService"
+  }
+}

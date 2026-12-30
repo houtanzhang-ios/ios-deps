@@ -1,0 +1,27 @@
+{
+  "name": "MPMDC",
+  "version": "1.0.0.261130095549",
+  "summary": "MPMDC - 支付宝钱包MPMDC类库",
+  "homepage": "https://www.mpaas.com/",
+  "license": "MIT",
+  "authors": "mPaaS",
+  "platforms": {
+    "ios": "5.0"
+  },
+  "source": {
+    "http": "https://mpaas-ios.oss-cn-hangzhou.aliyuncs.com/mPaaS-SDK-Public/MPMDC/1_0_0_261130095549.tar.gz"
+  },
+  "vendored_frameworks": "MPMDC.framework",
+  "resources": "MPMDC.framework/*.bundle",
+  "preserve_paths": "MPMDC.framework/*",
+  "requires_arc": true,
+  "xcconfig": {
+    "FRAMEWORK_SEARCH_PATHS": "$(PODS_ROOT)/MPMDC"
+  },
+  "dependencies": {
+    "APLog": [],
+    "MPDataCenter": [],
+    "MPSignatureAdapter": [],
+    "MPNetAnalysis": []
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "name": "A2UISDK",
+  "version": "1.0.0.261214124416",
+  "summary": "AI卡片引擎 A2UI 会话",
+  "homepage": "https://www.mpaas.com/",
+  "authors": "mPaaS",
+  "platforms": {
+    "ios": "15.0"
+  },
+  "vendored_frameworks": "**/A2UISDK.xcframework",
+  "libraries": [
+    "c++",
+    "z"
+  ],
+  "frameworks": [
+    "Foundation",
+    "UIKit"
+  ],
+  "dependencies": {
+    "AICardSDK": [],
+    "CubeKernel": [],
+    "kernel": [
+      "1.0.0.261207161801"
+    ]
+  },
+  "source": {
+    "http": "https://mpaas-ios.oss-cn-hangzhou.aliyuncs.com/mPaaS-SDK-Public/A2UISDK/1_0_0_261214124416.tar.gz"
+  },
+  "license": "MIT"
+}

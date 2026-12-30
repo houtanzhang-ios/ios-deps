@@ -1,0 +1,26 @@
+{
+  "name": "lib_algorithm_api",
+  "version": "1.0.0.260205110848",
+  "summary": "lib_algorithm_api - 支付宝钱包lib_algorithm_api类库",
+  "description": "* Detail about this framework.",
+  "homepage": "https://www.mpaas.com/",
+  "license": "MIT",
+  "authors": "mPaaS",
+  "platforms": {
+    "ios": "5.0"
+  },
+  "source": {
+    "http": "https://mpaas-ios.oss-cn-hangzhou.aliyuncs.com/mPaaS-SDK-Public/lib_algorithm_api/1_0_0_260205110848.tar.gz"
+  },
+  "preserve_paths": "lib_algorithm_api.framework/*",
+  "resources": "lib_algorithm_api.framework/*.bundle",
+  "dependencies": {
+    "ComponentService": [],
+    "common_componentservice": []
+  },
+  "vendored_frameworks": "lib_algorithm_api.framework",
+  "requires_arc": true,
+  "xcconfig": {
+    "FRAMEWORK_SEARCH_PATHS": "$(PODS_ROOT)/lib_algorithm_api"
+  }
+}

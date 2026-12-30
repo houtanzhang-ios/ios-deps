@@ -1,0 +1,25 @@
+{
+  "name": "MPSignatureAdapter",
+  "version": "1.0.0.261207145011",
+  "summary": "MPSignatureAdapter - 支付宝钱包MPSignatureAdapter类库",
+  "description": "* Detail about this framework.",
+  "homepage": "https://www.mpaas.com/",
+  "license": "MIT",
+  "authors": "mPaaS",
+  "platforms": {
+    "ios": "5.0"
+  },
+  "source": {
+    "http": "https://mpaas-ios.oss-cn-hangzhou.aliyuncs.com/mPaaS-SDK-Public/MPSignatureAdapter/1_0_0_261207145011.tar.gz"
+  },
+  "preserve_paths": "MPSignatureAdapter.xcframework/**/*",
+  "resources": "MPSignatureAdapter.xcframework/**/*.bundle",
+  "dependencies": {
+    "APLog": []
+  },
+  "vendored_frameworks": "MPSignatureAdapter.xcframework",
+  "requires_arc": true,
+  "xcconfig": {
+    "FRAMEWORK_SEARCH_PATHS": "$(PODS_ROOT)/MPSignatureAdapter"
+  }
+}

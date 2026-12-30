@@ -1,0 +1,24 @@
+{
+  "name": "MarsSDK",
+  "version": "1.0.0.261202165329",
+  "summary": "Mars animation playback and mKernel host integration",
+  "homepage": "https://www.mpaas.com/",
+  "authors": "mPaaS",
+  "platforms": {
+    "ios": "15.0"
+  },
+  "vendored_frameworks": "**/MarsSDK.xcframework",
+  "frameworks": "UIKit",
+  "dependencies": {
+    "MarsEngine": [
+      ">= 1.0.0"
+    ],
+    "kernel": [
+      "1.0.0.261201131605"
+    ]
+  },
+  "source": {
+    "http": "https://mpaas-ios.oss-cn-hangzhou.aliyuncs.com/mPaaS-SDK-Public/MarsSDK/1_0_0_261202165329.tar.gz"
+  },
+  "license": "MIT"
+}

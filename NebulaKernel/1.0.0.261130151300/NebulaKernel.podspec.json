@@ -1,0 +1,24 @@
+{
+  "name": "NebulaKernel",
+  "version": "1.0.0.261130151300",
+  "summary": "NebulaKernel - 支付宝钱包NebulaKernel类库",
+  "homepage": "https://www.mpaas.com/",
+  "license": "MIT",
+  "authors": "mPaaS",
+  "platforms": {
+    "ios": "15.0"
+  },
+  "source": {
+    "http": "https://mpaas-ios.oss-cn-hangzhou.aliyuncs.com/mPaaS-SDK-Public/NebulaKernel/1_0_0_261130151300.tar.gz"
+  },
+  "vendored_frameworks": "NebulaKernel.framework",
+  "resources": "NebulaKernel.framework/*.bundle",
+  "preserve_paths": "NebulaKernel.framework/*",
+  "requires_arc": true,
+  "xcconfig": {
+    "FRAMEWORK_SEARCH_PATHS": "$(PODS_ROOT)/NebulaKernel"
+  },
+  "dependencies": {
+    "NebulaPoseidon": []
+  }
+}

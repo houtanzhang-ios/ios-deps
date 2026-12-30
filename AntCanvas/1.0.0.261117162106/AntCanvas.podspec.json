@@ -1,0 +1,21 @@
+{
+  "name": "AntCanvas",
+  "version": "1.0.0.261117162106",
+  "summary": "AntCanvas - 支付宝钱包AntCanvas类库",
+  "homepage": "https://www.mpaas.com/",
+  "license": "MIT",
+  "authors": "mPaaS",
+  "platforms": {
+    "ios": "5.0"
+  },
+  "source": {
+    "http": "https://mpaas-ios.oss-cn-hangzhou.aliyuncs.com/mPaaS-SDK-Public/AntCanvas/1_0_0_261117162106.tar.gz"
+  },
+  "vendored_frameworks": "AntCanvas.framework",
+  "preserve_paths": "AntCanvas.framework/*",
+  "requires_arc": true,
+  "dependencies": {
+    "AUBase": [],
+    "AntGraphic": []
+  }
+}

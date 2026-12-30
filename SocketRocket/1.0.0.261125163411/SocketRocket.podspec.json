@@ -1,0 +1,21 @@
+{
+  "name": "SocketRocket",
+  "version": "1.0.0.261125163411",
+  "summary": "SocketRocket - 支付宝钱包SocketRocket类库",
+  "description": "* Detail about this framework.",
+  "homepage": "https://www.mpaas.com/",
+  "license": "MIT",
+  "authors": "mPaaS",
+  "platforms": {
+    "ios": "5.0"
+  },
+  "source": {
+    "http": "https://mpaas-ios.oss-cn-hangzhou.aliyuncs.com/mPaaS-SDK-Public/SocketRocket/1_0_0_261125163411.tar.gz"
+  },
+  "preserve_paths": "SocketRocket.xcframework/**/*",
+  "vendored_frameworks": "SocketRocket.xcframework",
+  "requires_arc": true,
+  "xcconfig": {
+    "FRAMEWORK_SEARCH_PATHS": "$(PODS_ROOT)/SocketRocket"
+  }
+}

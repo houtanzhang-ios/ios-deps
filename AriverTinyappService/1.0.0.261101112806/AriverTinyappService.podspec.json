@@ -1,0 +1,41 @@
+{
+  "name": "AriverTinyappService",
+  "version": "1.0.0.261101112806",
+  "summary": "AriverTinyappService - 支付宝钱包AriverTinyappService类库",
+  "homepage": "https://www.mpaas.com/",
+  "license": "MIT",
+  "authors": "mPaaS",
+  "platforms": {
+    "ios": "5.0"
+  },
+  "source": {
+    "http": "https://mpaas-ios.oss-cn-hangzhou.aliyuncs.com/mPaaS-SDK-Public/AriverTinyappService/1_0_0_261101112806.tar.gz"
+  },
+  "vendored_frameworks": "AriverTinyappService.framework",
+  "resources": "AriverTinyappService.framework/*.bundle",
+  "preserve_paths": "AriverTinyappService.framework/*",
+  "requires_arc": true,
+  "dependencies": {
+    "APMobileNetwork": [],
+    "APMobileFramework": [],
+    "AriverNebula": [],
+    "AriverNebulaBiz": [],
+    "AriverNebulaAppBiz": [],
+    "AriverNebulaSecurity": [],
+    "AriverNebulaTinyapp": [],
+    "AriverTinyAppCommon": [],
+    "APProtocolBuffers": [],
+    "APConfig": [],
+    "SPMTracker": [],
+    "AriverDebug": [],
+    "AriverWebSocket": [],
+    "NebulaApp": [],
+    "Masonry": [],
+    "mPaas": [],
+    "AntUI": [],
+    "APLog": []
+  },
+  "xcconfig": {
+    "FRAMEWORK_SEARCH_PATHS": "$(PODS_ROOT)/AriverTinyappService"
+  }
+}

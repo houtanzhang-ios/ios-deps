@@ -1,0 +1,25 @@
+{
+  "name": "zolozAppSecurityBuildSDK",
+  "version": "4.7.1.261130095541",
+  "summary": "zolozAppSecurityBuildSDK - 支付宝钱包zolozAppSecurityBuildSDK类库",
+  "homepage": "https://www.mpaas.com/",
+  "license": "MIT",
+  "authors": "mPaaS",
+  "platforms": {
+    "ios": "5.0"
+  },
+  "source": {
+    "http": "https://mpaas-ios.oss-cn-hangzhou.aliyuncs.com/mPaaS-SDK-Public/zolozAppSecurityBuildSDK/4_7_1_261130095541.tar.gz"
+  },
+  "vendored_frameworks": "zolozAppSecurityBuildSDK.framework",
+  "resources": "zolozAppSecurityBuildSDK.framework/*.bundle",
+  "preserve_paths": "zolozAppSecurityBuildSDK.framework/*",
+  "requires_arc": true,
+  "xcconfig": {
+    "FRAMEWORK_SEARCH_PATHS": "$(PODS_ROOT)/zolozAppSecurityBuildSDK"
+  },
+  "dependencies": {
+    "zolozIdentitySDK": [],
+    "APPSecuritySDKCore": []
+  }
+}

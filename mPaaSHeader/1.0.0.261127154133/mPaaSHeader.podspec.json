@@ -1,0 +1,22 @@
+{
+  "name": "mPaaSHeader",
+  "version": "1.0.0.261127154133",
+  "summary": "mPaaSHeader - 支付宝钱包mPaaSHeader类库",
+  "description": "* Detail about this framework.",
+  "homepage": "https://www.mpaas.com/",
+  "license": "MIT",
+  "authors": "mPaaS",
+  "platforms": {
+    "ios": "5.0"
+  },
+  "source": {
+    "http": "https://mpaas-ios.oss-cn-hangzhou.aliyuncs.com/mPaaS-SDK-Public/mPaaSHeader/1_0_0_261127154133.tar.gz"
+  },
+  "preserve_paths": "mPaaSHeader.xcframework/**/*",
+  "dependencies": {},
+  "vendored_frameworks": "mPaaSHeader.xcframework",
+  "requires_arc": true,
+  "xcconfig": {
+    "FRAMEWORK_SEARCH_PATHS": "$(PODS_ROOT)/mPaaSHeader"
+  }
+}

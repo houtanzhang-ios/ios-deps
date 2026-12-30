@@ -1,0 +1,18 @@
+{
+  "name": "AntUIKit",
+  "version": "1.0.0.261022192832",
+  "summary": "AntUIKit - 支付宝钱包AntUIKit类库",
+  "homepage": "https://www.mpaas.com/",
+  "license": "MIT",
+  "authors": "mPaaS",
+  "platforms": {
+    "ios": "7.0"
+  },
+  "source": {
+    "http": "https://mpaas-ios.oss-cn-hangzhou.aliyuncs.com/mPaaS-SDK-Public/AntUIKit/1_0_0_261022192832.tar.gz"
+  },
+  "vendored_frameworks": "AntUIKit.framework",
+  "resources": "AntUIKit.framework/*.bundle",
+  "preserve_paths": "AntUIKit.framework/*",
+  "requires_arc": true
+}

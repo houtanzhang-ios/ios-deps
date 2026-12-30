@@ -1,0 +1,30 @@
+{
+  "name": "MPAPPSecuritySDK",
+  "version": "1.0.0.260727174439",
+  "summary": "MPAPPSecuritySDK - 支付宝钱包MPAPPSecuritySDK类库",
+  "description": "* Detail about this framework.",
+  "homepage": "https://www.mpaas.com/",
+  "license": "MIT",
+  "authors": "mPaaS",
+  "platforms": {
+    "ios": "5.0"
+  },
+  "source": {
+    "http": "https://mpaas-ios.oss-cn-hangzhou.aliyuncs.com/mPaaS-SDK-Public/MPAPPSecuritySDK/1_0_0_260727174439.tar.gz"
+  },
+  "preserve_paths": "MPAPPSecuritySDKCore.framework/*",
+  "resources": "MPAPPSecuritySDKCore.framework/*.bundle",
+  "dependencies": {
+    "APMobileNetwork": [],
+    "MPDeviceIdentity": [],
+    "mPaas": [],
+    "APRemoteLogging": [],
+    "APProtocolBuffers": [],
+    "MPUTDIDAdapter": []
+  },
+  "vendored_frameworks": "MPAPPSecuritySDKCore.framework",
+  "requires_arc": true,
+  "xcconfig": {
+    "FRAMEWORK_SEARCH_PATHS": "$(PODS_ROOT)/MPAPPSecuritySDKCore"
+  }
+}

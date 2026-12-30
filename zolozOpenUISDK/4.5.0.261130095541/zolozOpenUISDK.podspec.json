@@ -1,0 +1,25 @@
+{
+  "name": "zolozOpenUISDK",
+  "version": "4.5.0.261130095541",
+  "summary": "zolozOpenUISDK - 支付宝钱包zolozOpenUISDK类库",
+  "homepage": "https://www.mpaas.com/",
+  "license": "MIT",
+  "authors": "mPaaS",
+  "platforms": {
+    "ios": "5.0"
+  },
+  "source": {
+    "http": "https://mpaas-ios.oss-cn-hangzhou.aliyuncs.com/mPaaS-SDK-Public/zolozOpenUISDK/4_5_0_261130095541.tar.gz"
+  },
+  "vendored_frameworks": "zolozOpenUISDK.framework",
+  "resources": "zolozOpenUISDK.framework/*.bundle",
+  "preserve_paths": "zolozOpenUISDK.framework/*",
+  "requires_arc": true,
+  "xcconfig": {
+    "FRAMEWORK_SEARCH_PATHS": "$(PODS_ROOT)/zolozOpenUISDK"
+  },
+  "dependencies": {
+    "zolozIdentitySDK": [],
+    "mPaas": []
+  }
+}

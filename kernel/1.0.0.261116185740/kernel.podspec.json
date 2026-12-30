@@ -1,0 +1,16 @@
+{
+  "name": "kernel",
+  "version": "1.0.0.261116185740",
+  "summary": "Minimal extension kernel for service SDKs and apps.",
+  "homepage": "https://www.mpaas.com/",
+  "license": "MIT",
+  "authors": "mPaaS",
+  "platforms": {
+    "ios": "13.0"
+  },
+  "vendored_frameworks": "Products/kernel.framework",
+  "frameworks": "Foundation",
+  "source": {
+    "http": "https://mpaas-ios.oss-cn-hangzhou.aliyuncs.com/mPaaS-SDK-Public/kernel/1_0_0_261116185740.tar.gz"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "name": "APWebP",
+  "version": "1.0.0.261201143650",
+  "summary": "APWebP - 支付宝钱包APWebP类库",
+  "description": "* Detail about this framework.",
+  "homepage": "https://www.mpaas.com/",
+  "license": "MIT",
+  "authors": "mPaaS",
+  "platforms": {
+    "ios": "15.0"
+  },
+  "source": {
+    "http": "https://mpaas-ios.oss-cn-hangzhou.aliyuncs.com/mPaaS-SDK-Public/APWebP/1_0_0_261201143650.tar.gz"
+  },
+  "vendored_frameworks": "APWebP.xcframework",
+  "preserve_paths": "APWebP.xcframework/**/*",
+  "requires_arc": true
+}

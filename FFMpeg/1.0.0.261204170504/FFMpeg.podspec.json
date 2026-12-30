@@ -1,0 +1,21 @@
+{
+  "name": "FFMpeg",
+  "version": "1.0.0.261204170504",
+  "summary": "FFMpeg - 支付宝钱包FFMpeg类库",
+  "description": "* Detail about this framework.",
+  "homepage": "https://www.mpaas.com/",
+  "license": "MIT",
+  "authors": "mPaaS",
+  "platforms": {
+    "ios": "11.0"
+  },
+  "source": {
+    "http": "https://mpaas-ios.oss-cn-hangzhou.aliyuncs.com/mPaaS-SDK-Public/FFMpeg/1_0_0_261204170504.tar.gz"
+  },
+  "preserve_paths": "Products/FFMpeg.xcframework",
+  "vendored_frameworks": "FFMpeg.xcframework",
+  "requires_arc": true,
+  "xcconfig": {
+    "FRAMEWORK_SEARCH_PATHS": "$(PODS_ROOT)/FFMpeg"
+  }
+}

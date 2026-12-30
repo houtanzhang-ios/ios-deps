@@ -1,0 +1,21 @@
+{
+  "name": "MPIDRSSDK",
+  "version": "1.0.0.261203141321",
+  "summary": "MPIDRSSDK - 支付宝钱包MPIDRSSDK类库",
+  "homepage": "https://www.mpaas.com/",
+  "license": "MIT",
+  "authors": "mPaaS",
+  "platforms": {
+    "ios": "5.0"
+  },
+  "source": {
+    "http": "https://mpaas-ios.oss-cn-hangzhou.aliyuncs.com/mPaaS-SDK-Public/MPIDRSSDK/1_0_0_261203141321.tar.gz"
+  },
+  "vendored_frameworks": "MPIDRSSDK.framework",
+  "resources": "MPIDRSSDK.framework/*.bundle",
+  "preserve_paths": "MPIDRSSDK.framework/*",
+  "requires_arc": true,
+  "xcconfig": {
+    "FRAMEWORK_SEARCH_PATHS": "$(PODS_ROOT)/MPIDRSSDK"
+  }
+}

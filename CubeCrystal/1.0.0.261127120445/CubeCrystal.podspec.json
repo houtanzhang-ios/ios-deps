@@ -1,0 +1,28 @@
+{
+  "name": "CubeCrystal",
+  "version": "1.0.0.261127120445",
+  "summary": "CubeCrystal - 支付宝钱包CubeCrystal类库",
+  "description": "* Detail about this framework.",
+  "homepage": "https://www.mpaas.com/",
+  "license": "MIT",
+  "authors": "mPaaS",
+  "platforms": {
+    "ios": "5.0"
+  },
+  "source": {
+    "http": "https://mpaas-ios.oss-cn-hangzhou.aliyuncs.com/mPaaS-SDK-Public/CubeCrystal/1_0_0_261127120445.tar.gz",
+    "type": "tgz",
+    "sha256": "73e937da2e9e37357c683cee2f3d96e68379f9c3789f26d67153cb9200d0813c"
+  },
+  "preserve_paths": "{Products/,}CubeCrystal.framework/*",
+  "dependencies": {
+    "CubeKernel": [
+      "= 1.0.0.261127114723"
+    ]
+  },
+  "vendored_frameworks": "{Products/,}CubeCrystal.framework",
+  "requires_arc": true,
+  "xcconfig": {
+    "FRAMEWORK_SEARCH_PATHS": "$(PODS_ROOT)/CubeCrystal"
+  }
+}

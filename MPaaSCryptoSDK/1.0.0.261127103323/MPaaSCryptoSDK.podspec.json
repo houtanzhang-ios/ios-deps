@@ -1,0 +1,26 @@
+{
+  "name": "MPaaSCryptoSDK",
+  "version": "1.0.0.261127103323",
+  "summary": "MPaaSCryptoSDK - 支付宝钱包MPaaSCryptoSDK类库",
+  "homepage": "https://www.mpaas.com/",
+  "license": "MIT",
+  "authors": "mPaaS",
+  "platforms": {
+    "ios": "8.0"
+  },
+  "source": {
+    "http": "https://mpaas-ios.oss-cn-hangzhou.aliyuncs.com/mPaaS-SDK-Public/MPaaSCryptoSDK/1_0_0_261127103323.tar.gz"
+  },
+  "vendored_frameworks": "MPaaSCryptoSDK.framework",
+  "libraries": "c++",
+  "resources": "MPaaSCryptoSDK.framework/*.bundle",
+  "preserve_paths": "MPaaSCryptoSDK.framework/*",
+  "requires_arc": true,
+  "xcconfig": {
+    "FRAMEWORK_SEARCH_PATHS": "$(PODS_ROOT)/MPaaSCryptoSDK"
+  },
+  "dependencies": {
+    "APOpenSSL": [],
+    "APLog": []
+  }
+}

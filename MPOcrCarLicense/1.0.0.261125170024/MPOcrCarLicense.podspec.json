@@ -1,0 +1,16 @@
+{
+  "name": "MPOcrCarLicense",
+  "version": "1.0.0.261125170024",
+  "summary": "MPOcrCarLicense - 支付宝钱包MPOcrCarLicense类库",
+  "homepage": "https://www.mpaas.com/",
+  "license": "MIT",
+  "authors": "mPaaS",
+  "platforms": {
+    "ios": "5.0"
+  },
+  "source": {
+    "http": "https://mpaas-ios.oss-cn-hangzhou.aliyuncs.com/mPaaS-SDK-Public/MPOcrCarLicense/1_0_0_261125170024.tar.gz"
+  },
+  "vendored_frameworks": "MPOcrCarLicense.framework",
+  "resources": "MPOcrCarLicense.framework/*.bundle"
+}

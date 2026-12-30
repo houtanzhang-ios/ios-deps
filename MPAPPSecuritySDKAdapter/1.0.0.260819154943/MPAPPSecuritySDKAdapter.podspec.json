@@ -1,0 +1,24 @@
+{
+  "name": "MPAPPSecuritySDKAdapter",
+  "version": "1.0.0.260819154943",
+  "summary": "MPAPPSecuritySDKAdapter - 支付宝钱包MPAPPSecuritySDKAdapter类库",
+  "description": "* Detail about this framework.",
+  "homepage": "https://www.mpaas.com/",
+  "license": "MIT",
+  "authors": "mPaaS",
+  "platforms": {
+    "ios": "14.0"
+  },
+  "source": {
+    "http": "https://mpaas-ios.oss-cn-hangzhou.aliyuncs.com/mPaaS-SDK-Public/MPAPPSecuritySDKAdapter/1_0_0_260819154943.tar.gz"
+  },
+  "preserve_paths": "MPAPPSecuritySDKAdapter.framework/*",
+  "vendored_frameworks": "MPAPPSecuritySDKAdapter.framework",
+  "requires_arc": true,
+  "xcconfig": {
+    "FRAMEWORK_SEARCH_PATHS": "$(PODS_ROOT)/MPAPPSecuritySDKAdapter"
+  },
+  "user_target_xcconfig": {
+    "OTHER_LDFLAGS": "$(inherited) -ObjC"
+  }
+}

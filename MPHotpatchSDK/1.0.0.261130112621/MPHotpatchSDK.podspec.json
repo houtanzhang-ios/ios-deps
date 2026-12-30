@@ -1,0 +1,30 @@
+{
+  "name": "MPHotpatchSDK",
+  "version": "1.0.0.261130112621",
+  "summary": "hotpatch热修复库",
+  "homepage": "https://www.mpaas.com/",
+  "license": "MIT",
+  "authors": "mPaaS",
+  "platforms": {
+    "ios": "8.0"
+  },
+  "source": {
+    "http": "https://mpaas-ios.oss-cn-hangzhou.aliyuncs.com/mPaaS-SDK-Public/MPHotpatchSDK/1_0_0_261130112621.tar.gz"
+  },
+  "vendored_frameworks": "MPHotpatchSDK.framework",
+  "libraries": [
+    "z",
+    "c++"
+  ],
+  "resources": "MPHotpatchSDK.framework/*.bundle",
+  "preserve_paths": "MPHotpatchSDK.framework/*",
+  "requires_arc": true,
+  "dependencies": {
+    "APProtocolBuffers": [],
+    "APRemoteLogging": [],
+    "mPaas": [],
+    "APMobileNetwork": [],
+    "APOpenSSL": [],
+    "MPMpaaSService": []
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "name": "ZetaToygerServiceAlgo",
+  "version": "4.7.1.261209144036",
+  "summary": "zoloz Algorithm Library",
+  "homepage": "https://www.mpaas.com/",
+  "license": "MIT",
+  "authors": "mPaaS",
+  "platforms": {
+    "ios": "15.0"
+  },
+  "source": {
+    "http": "https://mpaas-ios.oss-cn-hangzhou.aliyuncs.com/mPaaS-SDK-Public/ZetaToygerServiceAlgo/4_7_1_261209144036.tar.gz"
+  },
+  "vendored_frameworks": "ZetaToygerServiceAlgo.xcframework",
+  "resources": "ZetaToygerServiceAlgo.xcframework/**/*.bundle",
+  "preserve_paths": "ZetaToygerServiceAlgo.xcframework/**/*",
+  "requires_arc": true,
+  "xcconfig": {
+    "FRAMEWORK_SEARCH_PATHS": "$(PODS_ROOT)/ZetaToygerServiceAlgo"
+  }
+}

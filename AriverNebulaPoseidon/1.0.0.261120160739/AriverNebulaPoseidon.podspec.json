@@ -1,0 +1,25 @@
+{
+  "name": "AriverNebulaPoseidon",
+  "version": "1.0.0.261120160739",
+  "summary": "AriverNebulaPoseidon - 支付宝钱包AriverNebulaPoseidon类库",
+  "homepage": "https://www.mpaas.com/",
+  "license": "MIT",
+  "authors": "mPaaS",
+  "platforms": {
+    "ios": "5.0"
+  },
+  "source": {
+    "http": "https://mpaas-ios.oss-cn-hangzhou.aliyuncs.com/mPaaS-SDK-Public/AriverNebulaPoseidon/1_0_0_261120160739.tar.gz"
+  },
+  "vendored_frameworks": "AriverNebulaPoseidon.framework",
+  "resources": "AriverNebulaPoseidon.framework/*.bundle",
+  "preserve_paths": "AriverNebulaPoseidon.framework/*",
+  "requires_arc": true,
+  "dependencies": {
+    "AriverKernel": [],
+    "APLog": []
+  },
+  "xcconfig": {
+    "FRAMEWORK_SEARCH_PATHS": "$(PODS_ROOT)/AriverNebulaPoseidon"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "name": "sdk_mpaas_game_engine",
+  "version": "1.0.0.261213141254",
+  "summary": "mPaaS 自研游戏引擎内部开发包",
+  "homepage": "https://www.mpaas.com/",
+  "authors": "mPaaS",
+  "platforms": {
+    "ios": "17.6"
+  },
+  "vendored_frameworks": "Vendor/MG-0.1.28/*.xcframework",
+  "resources": "Vendor/MG-0.1.28/RuntimeAssets/*",
+  "requires_arc": true,
+  "source": {
+    "http": "https://mpaas-ios.oss-cn-hangzhou.aliyuncs.com/mPaaS-SDK-Public/sdk_mpaas_game_engine/1_0_0_261213141254.tar.gz"
+  },
+  "license": "MIT"
+}

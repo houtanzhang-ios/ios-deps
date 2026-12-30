@@ -1,0 +1,26 @@
+{
+  "name": "Nebula",
+  "version": "1.0.0.261130203119",
+  "summary": "Nebula - 支付宝钱包Nebula类库",
+  "homepage": "https://www.mpaas.com/",
+  "license": "MIT",
+  "authors": "mPaaS",
+  "platforms": {
+    "ios": "15.0"
+  },
+  "source": {
+    "http": "https://mpaas-ios.oss-cn-hangzhou.aliyuncs.com/mPaaS-SDK-Public/Nebula/1_0_0_261130203119.tar.gz"
+  },
+  "vendored_frameworks": "Nebula.framework",
+  "preserve_paths": "Nebula.framework/*",
+  "requires_arc": true,
+  "xcconfig": {
+    "FRAMEWORK_SEARCH_PATHS": "$(PODS_ROOT)/Nebula"
+  },
+  "dependencies": {
+    "APMobileFramework": [],
+    "APMobileNetwork": [],
+    "NebulaSDK": [],
+    "NebulaKernel": []
+  }
+}

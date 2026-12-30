@@ -1,0 +1,45 @@
+{
+  "name": "NebulaApp",
+  "version": "1.0.0.261029160803",
+  "summary": "NebulaApp - 支付宝钱包NebulaApp类库",
+  "homepage": "https://www.mpaas.com/",
+  "license": "MIT",
+  "authors": "mPaaS",
+  "platforms": {
+    "ios": "5.0"
+  },
+  "source": {
+    "http": "https://mpaas-ios.oss-cn-hangzhou.aliyuncs.com/mPaaS-SDK-Public/NebulaApp/1_0_0_261029160803.tar.gz"
+  },
+  "vendored_frameworks": "NebulaApp.framework",
+  "preserve_paths": "NebulaApp.framework/*",
+  "requires_arc": true,
+  "dependencies": {
+    "APMobileNetwork": [],
+    "APMobileFramework": [],
+    "NebulaResource": [],
+    "AriverNebulaPoseidon": [],
+    "MPDataCenter": [],
+    "AntUI": [],
+    "AriverNebulaAppManager": [],
+    "AriverNebulaSDK": [],
+    "AriverKernel": [],
+    "AriverApp": [],
+    "AriverRuntime": [],
+    "AriverApi": [],
+    "AriverConfig": [],
+    "AriverResource": [],
+    "AriverNebulaKernel": [],
+    "FullLinkTracker": [],
+    "AriverSecurity": [],
+    "AriverNebula": [],
+    "AriverNebulaBiz": [],
+    "AriverTinyAppCommon": [],
+    "AriverNebulaLogging": [],
+    "AriverNebulaSecurity": [],
+    "SPMTracker": []
+  },
+  "xcconfig": {
+    "FRAMEWORK_SEARCH_PATHS": "$(PODS_ROOT)/NebulaApp"
+  }
+}

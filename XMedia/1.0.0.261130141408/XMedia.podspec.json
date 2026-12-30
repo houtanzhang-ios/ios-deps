@@ -1,0 +1,27 @@
+{
+  "name": "XMedia",
+  "version": "1.0.0.261130141408",
+  "summary": "XMedia - 支付宝钱包XMedia类库",
+  "homepage": "https://www.mpaas.com/",
+  "license": "MIT",
+  "authors": "mPaaS",
+  "platforms": {
+    "ios": "5.0"
+  },
+  "source": {
+    "http": "https://mpaas-ios.oss-cn-hangzhou.aliyuncs.com/mPaaS-SDK-Public/XMedia/1_0_0_261130141408.tar.gz"
+  },
+  "vendored_frameworks": "XMedia.framework",
+  "resources": "XMedia.framework/*.bundle",
+  "preserve_paths": "XMedia.framework/*",
+  "requires_arc": true,
+  "xcconfig": {
+    "FRAMEWORK_SEARCH_PATHS": "$(PODS_ROOT)/XMedia"
+  },
+  "dependencies": {
+    "APMUtils": [],
+    "xNN": [],
+    "libCVEngine": [],
+    "APOpenSSL": []
+  }
+}

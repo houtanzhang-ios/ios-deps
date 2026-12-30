@@ -1,0 +1,27 @@
+{
+  "name": "AriverWifi",
+  "version": "1.0.0.261203143136",
+  "summary": "AriverWifi - 支付宝钱包AriverWifi类库",
+  "description": "* Detail about this framework.",
+  "homepage": "https://www.mpaas.com/",
+  "license": "MIT",
+  "authors": "mPaaS",
+  "platforms": {
+    "ios": "8.0"
+  },
+  "source": {
+    "http": "https://mpaas-ios.oss-cn-hangzhou.aliyuncs.com/mPaaS-SDK-Public/AriverWifi/1_0_0_261203143136.tar.gz"
+  },
+  "preserve_paths": "AriverWifi.xcframework/**/*",
+  "frameworks": "NetworkExtension",
+  "dependencies": {
+    "AriverKernel": [],
+    "AriverApp": [],
+    "AriverRuntime": []
+  },
+  "vendored_frameworks": "AriverWifi.xcframework",
+  "requires_arc": true,
+  "xcconfig": {
+    "FRAMEWORK_SEARCH_PATHS": "$(PODS_ROOT)/AriverWifi"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "name": "product_luistorage",
+  "version": "1.0.260126144523",
+  "summary": "product_luistorage - 支付宝钱包product_luistorage类库",
+  "description": "* Detail about this framework.",
+  "homepage": "https://www.mpaas.com/",
+  "license": "MIT",
+  "authors": "mPaaS",
+  "platforms": {
+    "ios": "5.0"
+  },
+  "source": {
+    "http": "https://mpaas-ios.oss-cn-hangzhou.aliyuncs.com/mPaaS-SDK-Public/product_luistorage/1_0_260126144523.tar.gz"
+  },
+  "preserve_paths": "product_luistorage.framework/*",
+  "resources": "product_luistorage.framework/*.bundle",
+  "dependencies": {
+    "product_xui_api": [],
+    "MPDataCenter": []
+  },
+  "vendored_frameworks": "product_luistorage.framework",
+  "requires_arc": true,
+  "xcconfig": {
+    "FRAMEWORK_SEARCH_PATHS": "$(PODS_ROOT)/product_luistorage"
+  }
+}

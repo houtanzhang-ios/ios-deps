@@ -1,0 +1,49 @@
+{
+  "name": "AriverNebulaBiz",
+  "version": "1.0.0.261229171300",
+  "summary": "AriverNebulaBiz - 支付宝钱包NAriverNebulaBiz类库",
+  "homepage": "https://www.mpaas.com/",
+  "license": "MIT",
+  "authors": "mPaaS",
+  "platforms": {
+    "ios": "15.0"
+  },
+  "source": {
+    "http": "https://mpaas-ios.oss-cn-hangzhou.aliyuncs.com/mPaaS-SDK-Public/AriverNebulaBiz/1_0_0_261229171300.tar.gz"
+  },
+  "vendored_frameworks": "AriverNebulaBiz.xcframework",
+  "resources": "AriverNebulaBiz.xcframework/**/*.bundle",
+  "frameworks": "MessageUI",
+  "preserve_paths": "AriverNebulaBiz.xcframework/**/*",
+  "requires_arc": true,
+  "xcconfig": {
+    "FRAMEWORK_SEARCH_PATHS": "$(PODS_ROOT)/AriverNebulaBiz"
+  },
+  "dependencies": {
+    "APMobileFramework": [],
+    "APCommonUI": [],
+    "APRemoteLogging": [],
+    "APProtocolBuffers": [],
+    "AriverNebula": [],
+    "AriverNebulaPoseidon": [],
+    "AriverNebulaSDK": [],
+    "AriverNebulaKernel": [],
+    "AriverNebulaAppBiz": [],
+    "AntUI": [],
+    "AriverNebulaLogging": [],
+    "AriverNebulaTinyapp": [],
+    "NebulaResource": [],
+    "AriverRuntime": [],
+    "AriverKernel": [],
+    "AriverResource": [],
+    "AriverApp": [],
+    "AriverApi": [],
+    "AriverTinyAppCommon": [],
+    "AriverNebulaConfig": [],
+    "MPDataCenter": [],
+    "AriverComponent": [],
+    "mPaas": [],
+    "NBInside": [],
+    "APOpenSSL": []
+  }
+}

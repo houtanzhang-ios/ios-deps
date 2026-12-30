@@ -1,0 +1,27 @@
+{
+  "name": "AFWFinanceChart",
+  "version": "1.0.0.261210110113",
+  "summary": "AFWFinanceChart - 支付宝钱包AFWFinanceChart类库",
+  "homepage": "https://www.mpaas.com/",
+  "license": "MIT",
+  "authors": "mPaaS",
+  "platforms": {
+    "ios": "15.0"
+  },
+  "source": {
+    "http": "https://mpaas-ios.oss-cn-hangzhou.aliyuncs.com/mPaaS-SDK-Public/AFWFinanceChart/1_0_0_261210110113.tar.gz"
+  },
+  "vendored_frameworks": "AFWFinanceChart.xcframework",
+  "resources": "AFWFinanceChart.xcframework/**/*.bundle",
+  "preserve_paths": "AFWFinanceChart.xcframework/**/*",
+  "requires_arc": true,
+  "xcconfig": {
+    "FRAMEWORK_SEARCH_PATHS": "$(PODS_ROOT)/AFWFinanceChart"
+  },
+  "dependencies": {
+    "APLog": [],
+    "mPaas": [],
+    "AntCube": [],
+    "APRemoteLogging": []
+  }
+}

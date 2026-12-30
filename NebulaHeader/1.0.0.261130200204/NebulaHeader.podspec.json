@@ -1,0 +1,23 @@
+{
+  "name": "NebulaHeader",
+  "version": "1.0.0.261130200204",
+  "summary": "支付宝钱包NebulaHeader类库",
+  "description": "支付宝钱包NebulaHeader类库",
+  "homepage": "https://www.mpaas.com/",
+  "license": "MIT",
+  "authors": "mPaaS",
+  "platforms": {
+    "ios": "7.0"
+  },
+  "source": {
+    "http": "https://mpaas-ios.oss-cn-hangzhou.aliyuncs.com/mPaaS-SDK-Public/NebulaHeader/1_0_0_261130200204.tar.gz"
+  },
+  "dependencies": {
+    "APLog": [],
+    "mPaaSHeader": []
+  },
+  "vendored_frameworks": "NebulaHeader.xcframework",
+  "preserve_paths": "NebulaHeader.xcframework/**/*",
+  "requires_arc": true,
+  "weak_frameworks": "Foundation"
+}

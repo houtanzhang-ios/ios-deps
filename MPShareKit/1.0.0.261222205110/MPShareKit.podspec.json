@@ -1,0 +1,33 @@
+{
+  "name": "MPShareKit",
+  "version": "1.0.0.261222205110",
+  "summary": "分享库",
+  "homepage": "https://www.mpaas.com/",
+  "license": "MIT",
+  "authors": "mPaaS",
+  "platforms": {
+    "ios": "15.0"
+  },
+  "source": {
+    "http": "https://mpaas-ios.oss-cn-hangzhou.aliyuncs.com/mPaaS-SDK-Public/MPShareKit/1_0_0_261222205110.tar.gz"
+  },
+  "vendored_frameworks": "MPShareKit.xcframework",
+  "libraries": [
+    "z",
+    "c++",
+    "sqlite3"
+  ],
+  "resources": "MPShareKit.xcframework/**/*.bundle",
+  "frameworks": [
+    "CoreTelephony",
+    "SystemConfiguration"
+  ],
+  "preserve_paths": "MPShareKit.xcframework/**/*",
+  "requires_arc": true,
+  "dependencies": {
+    "APRemoteLogging": [],
+    "TencentOpenAPI": [],
+    "WeiboSDK": [],
+    "DTShareKit": []
+  }
+}

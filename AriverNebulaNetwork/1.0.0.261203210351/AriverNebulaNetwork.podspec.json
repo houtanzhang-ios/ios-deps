@@ -1,0 +1,41 @@
+{
+  "name": "AriverNebulaNetwork",
+  "version": "1.0.0.261203210351",
+  "summary": "AriverNebulaNetwork - 支付宝钱包AriverNebulaNetwork类库",
+  "description": "* Detail about this framework.",
+  "homepage": "https://www.mpaas.com/",
+  "license": "MIT",
+  "authors": "mPaaS",
+  "platforms": {
+    "ios": "5.0"
+  },
+  "source": {
+    "http": "https://mpaas-ios.oss-cn-hangzhou.aliyuncs.com/mPaaS-SDK-Public/AriverNebulaNetwork/1_0_0_261203210351.tar.gz"
+  },
+  "preserve_paths": "AriverNebulaNetwork.xcframework/**/*",
+  "resources": "AriverNebulaNetwork.xcframework/**/*.bundle",
+  "dependencies": {
+    "APMobileNetwork": [],
+    "APMobileFramework": [],
+    "APLog": [],
+    "APBaseInterfaceAdapter": [],
+    "AntUI": [],
+    "AriverNebula": [],
+    "AriverNebulaPoseidon": [],
+    "AriverNebulaSDK": [],
+    "AriverNebulaConfig": [],
+    "AriverNebulaLogging": [],
+    "MASSProxy": [],
+    "AriverKernel": [],
+    "AriverApp": [],
+    "NebulaResource": [],
+    "MPDataCenter": [],
+    "AriverSecurity": [],
+    "mPaas": []
+  },
+  "vendored_frameworks": "AriverNebulaNetwork.xcframework",
+  "requires_arc": true,
+  "xcconfig": {
+    "FRAMEWORK_SEARCH_PATHS": "$(PODS_ROOT)/AriverNebulaNetwork"
+  }
+}

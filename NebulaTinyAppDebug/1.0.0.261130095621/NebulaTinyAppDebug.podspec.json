@@ -1,0 +1,30 @@
+{
+  "name": "NebulaTinyAppDebug",
+  "version": "1.0.0.261130095621",
+  "summary": "NebulaTinyAppDebug - 支付宝钱包NebulaTinyAppDebug类库",
+  "homepage": "https://www.mpaas.com/",
+  "license": "MIT",
+  "authors": "mPaaS",
+  "platforms": {
+    "ios": "15.0"
+  },
+  "source": {
+    "http": "https://mpaas-ios.oss-cn-hangzhou.aliyuncs.com/mPaaS-SDK-Public/NebulaTinyAppDebug/1_0_0_261130095621.tar.gz"
+  },
+  "vendored_frameworks": "NebulaTinyAppDebug.framework",
+  "resources": "NebulaTinyAppDebug.framework/*.bundle",
+  "preserve_paths": "NebulaTinyAppDebug.framework/*",
+  "requires_arc": true,
+  "xcconfig": {
+    "FRAMEWORK_SEARCH_PATHS": "$(PODS_ROOT)/NebulaTinyAppDebug"
+  },
+  "dependencies": {
+    "APMobileNetwork": [],
+    "APMobileFramework": [],
+    "Nebula": [],
+    "NebulaSDK": [],
+    "NebulaNetwork": [],
+    "TinyAppCommon": [],
+    "AntUI": []
+  }
+}

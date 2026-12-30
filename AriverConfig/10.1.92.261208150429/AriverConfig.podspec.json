@@ -1,0 +1,24 @@
+{
+  "name": "AriverConfig",
+  "version": "10.1.92.261208150429",
+  "summary": "AriverConfig - 支付宝钱包AriverConfig类库",
+  "description": "* Detail about this framework.",
+  "homepage": "https://www.mpaas.com/",
+  "license": "MIT",
+  "authors": "mPaaS",
+  "platforms": {
+    "ios": "15.0"
+  },
+  "source": {
+    "http": "https://mpaas-ios.oss-cn-hangzhou.aliyuncs.com/mPaaS-SDK-Public/AriverConfig/10_1_92_261208150429.tar.gz"
+  },
+  "prefix_header_file": "SupportingFiles/AriverConfig-Prefix.pch",
+  "exclude_files": "Classes/Exclude",
+  "preserve_paths": "AriverConfig.xcframework/**/*",
+  "header_dir": "AriverConfig",
+  "vendored_frameworks": "AriverConfig.xcframework",
+  "requires_arc": true,
+  "xcconfig": {
+    "FRAMEWORK_SEARCH_PATHS": "$(PODS_ROOT)/AriverConfig"
+  }
+}

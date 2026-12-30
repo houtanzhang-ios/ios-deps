@@ -1,0 +1,21 @@
+{
+  "name": "APCocoaAsyncSocket",
+  "version": "1.0.0.261130191146",
+  "summary": "APCocoaAsyncSocket - 支付宝钱包APCocoaAsyncSocket类库",
+  "homepage": "https://www.mpaas.com/",
+  "license": "MIT",
+  "authors": "mPaaS",
+  "platforms": {
+    "ios": "5.0"
+  },
+  "source": {
+    "http": "https://mpaas-ios.oss-cn-hangzhou.aliyuncs.com/mPaaS-SDK-Public/APCocoaAsyncSocket/1_0_0_261130191146.tar.gz"
+  },
+  "vendored_frameworks": "APCocoaAsyncSocket.framework",
+  "resources": "APCocoaAsyncSocket.framework/*.bundle",
+  "preserve_paths": "APCocoaAsyncSocket.framework/*",
+  "requires_arc": true,
+  "xcconfig": {
+    "FRAMEWORK_SEARCH_PATHS": "$(PODS_ROOT)/APCocoaAsyncSocket"
+  }
+}

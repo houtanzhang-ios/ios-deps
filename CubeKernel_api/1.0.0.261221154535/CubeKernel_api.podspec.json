@@ -1,0 +1,32 @@
+{
+  "name": "CubeKernel_api",
+  "version": "1.0.0.261221154535",
+  "summary": "卡片 1.0 iOS 内核接口。",
+  "homepage": "https://www.mpaas.com/",
+  "authors": "mPaaS",
+  "platforms": {
+    "ios": "15.0"
+  },
+  "vendored_frameworks": "**/*.xcframework",
+  "libraries": [
+    "c++",
+    "z",
+    "sqlite3"
+  ],
+  "frameworks": [
+    "Foundation",
+    "UIKit",
+    "CoreGraphics",
+    "CoreText",
+    "QuartzCore",
+    "ImageIO",
+    "JavaScriptCore"
+  ],
+  "user_target_xcconfig": {
+    "OTHER_LDFLAGS": "$(inherited) -ObjC -Wl,-dead_strip"
+  },
+  "source": {
+    "http": "https://mpaas-ios.oss-cn-hangzhou.aliyuncs.com/mPaaS-SDK-Public/CubeKernel_api/1_0_0_261221154535.tar.gz"
+  },
+  "license": "MIT"
+}

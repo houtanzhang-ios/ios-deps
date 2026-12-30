@@ -1,0 +1,38 @@
+{
+  "name": "APMobileLBS",
+  "version": "1.0.1.261130095621",
+  "summary": "APMobileLBS - 支付宝APMobileLBS类库",
+  "homepage": "https://www.mpaas.com/",
+  "license": "MIT",
+  "authors": "mPaaS",
+  "platforms": {
+    "ios": "5.0"
+  },
+  "source": {
+    "http": "https://mpaas-ios.oss-cn-hangzhou.aliyuncs.com/mPaaS-SDK-Public/APMobileLBS/1_0_1_261130095621.tar.gz"
+  },
+  "vendored_frameworks": "APMobileLBS.framework",
+  "resources": "APMobileLBS.framework/*.bundle",
+  "frameworks": [
+    "CoreLocation",
+    "Accelerate"
+  ],
+  "preserve_paths": "APMobileLBS.framework/*",
+  "requires_arc": true,
+  "xcconfig": {
+    "FRAMEWORK_SEARCH_PATHS": "$(PODS_ROOT)/APMobileLBS"
+  },
+  "dependencies": {
+    "APMobileNetwork": [],
+    "APProtocolBuffers": [],
+    "APRemoteLogging": [],
+    "MPDataCenter": [],
+    "AMapFoundationKit": [],
+    "MAMapKit": [],
+    "APLog": [],
+    "mPaas": [],
+    "AntUI": [],
+    "AMapSearchKit": [],
+    "mPaaSHeader": []
+  }
+}

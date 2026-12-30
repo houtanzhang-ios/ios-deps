@@ -1,0 +1,39 @@
+{
+  "name": "AntUI",
+  "version": "1.0.0.261029160337",
+  "summary": "AntUI - 支付宝钱包AntUI类库",
+  "homepage": "https://www.mpaas.com/",
+  "license": "MIT",
+  "authors": "mPaaS",
+  "platforms": {
+    "ios": "5.0"
+  },
+  "source": {
+    "http": "https://mpaas-ios.oss-cn-hangzhou.aliyuncs.com/mPaaS-SDK-Public/AntUI/1_0_0_261029160337.tar.gz"
+  },
+  "vendored_frameworks": "AntUI.framework",
+  "resources": "AntUI.framework/*.bundle",
+  "frameworks": [
+    "UIKit",
+    "Foundation",
+    "Accelerate"
+  ],
+  "preserve_paths": "AntUI.framework/*",
+  "requires_arc": true,
+  "dependencies": {
+    "AntUIKit": [],
+    "AntUIToken": [],
+    "TTTAttributedLabel": [],
+    "AUKeyboard": [],
+    "MBProgressHUD": [],
+    "Masonry": [],
+    "AUTheme": [],
+    "AUBase": [],
+    "AUToken": [],
+    "mPaas": [],
+    "APMobileFramework": []
+  },
+  "xcconfig": {
+    "FRAMEWORK_SEARCH_PATHS": "$(PODS_ROOT)/AntUI"
+  }
+}

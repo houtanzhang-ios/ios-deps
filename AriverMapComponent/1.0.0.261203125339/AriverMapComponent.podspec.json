@@ -1,0 +1,27 @@
+{
+  "name": "AriverMapComponent",
+  "version": "1.0.0.261203125339",
+  "summary": "AriverMapComponent - 支付宝钱包AriverMapComponent类库",
+  "homepage": "https://www.mpaas.com/",
+  "license": "MIT",
+  "authors": "mPaaS",
+  "platforms": {
+    "ios": "5.0"
+  },
+  "source": {
+    "http": "https://mpaas-ios.oss-cn-hangzhou.aliyuncs.com/mPaaS-SDK-Public/AriverMapComponent/1_0_0_261203125339.tar.gz"
+  },
+  "vendored_frameworks": "AriverMapComponent.framework",
+  "resources": "AriverMapComponent.framework/*.bundle",
+  "preserve_paths": "AriverMapComponent.framework/*",
+  "requires_arc": true,
+  "xcconfig": {
+    "FRAMEWORK_SEARCH_PATHS": "$(PODS_ROOT)/AriverMapComponent"
+  },
+  "dependencies": {
+    "AriverMap": [],
+    "AriverResource": [],
+    "AriverRuntime": [],
+    "AriverApp": []
+  }
+}

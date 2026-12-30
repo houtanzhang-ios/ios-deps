@@ -1,0 +1,30 @@
+{
+  "name": "BioAuthEngine",
+  "version": "1.0.0.261016151319",
+  "summary": "BioAuthEngine - 支付宝钱包BioAuthEngine类库",
+  "homepage": "https://www.mpaas.com/",
+  "license": "MIT",
+  "authors": "mPaaS",
+  "platforms": {
+    "ios": "7.0"
+  },
+  "source": {
+    "http": "https://mpaas-ios.oss-cn-hangzhou.aliyuncs.com/mPaaS-SDK-Public/BioAuthEngine/1_0_0_261016151319.tar.gz"
+  },
+  "vendored_frameworks": "BioAuthEngine.framework",
+  "resources": "BioAuthEngine.framework/*.bundle",
+  "frameworks": [
+    "AVFoundation",
+    "CoreTelephony",
+    "CoreMotion",
+    "CoreLocation",
+    "SystemConfiguration"
+  ],
+  "preserve_paths": "BioAuthEngine.framework/*",
+  "requires_arc": true,
+  "dependencies": {
+    "BioAuthAPI": [],
+    "ZolozSensorServices": [],
+    "ZolozUtility": []
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "name": "Canvas",
+  "version": "1.0.0.261209153029",
+  "summary": "Canvas - 支付宝钱包Canvas类库",
+  "homepage": "https://www.mpaas.com/",
+  "license": "MIT",
+  "authors": "mPaaS",
+  "platforms": {
+    "ios": "5.0"
+  },
+  "source": {
+    "http": "https://mpaas-ios.oss-cn-hangzhou.aliyuncs.com/mPaaS-SDK-Public/Canvas/1_0_0_261209153029.tar.gz"
+  },
+  "vendored_frameworks": "Canvas.framework",
+  "resources": "Canvas.framework/*.bundle",
+  "preserve_paths": "Canvas.framework/*",
+  "requires_arc": true,
+  "xcconfig": {
+    "FRAMEWORK_SEARCH_PATHS": "$(PODS_ROOT)/Canvas"
+  },
+  "dependencies": {
+    "APMobileNetwork": [],
+    "APMobileFramework": [],
+    "APMobileLBS": [],
+    "APRemoteLogging": [],
+    "mPaaSHeader": [],
+    "APConfig": [],
+    "APProtocolBuffers": [],
+    "APMultimedia": [],
+    "AntUI": [],
+    "APLog": [],
+    "AntGraphic": [],
+    "AntCanvas": [],
+    "BeePhoto": [],
+    "AriverAOMPFileManager": []
+  }
+}

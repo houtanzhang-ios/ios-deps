@@ -1,0 +1,29 @@
+{
+  "name": "AriverDebug",
+  "version": "1.0.0.261201112047",
+  "summary": "AriverDebug - AriverDebug",
+  "homepage": "https://www.mpaas.com/",
+  "license": "MIT",
+  "authors": "mPaaS",
+  "platforms": {
+    "ios": "8.0"
+  },
+  "vendored_frameworks": "AriverDebug.framework",
+  "resources": [
+    "AriverDebug.framework/*.bundle",
+    "Resources/*.bundle"
+  ],
+  "preserve_paths": "AriverDebug.framework/*",
+  "requires_arc": true,
+  "xcconfig": {
+    "FRAMEWORK_SEARCH_PATHS": "$(PODS_ROOT)/AriverDebug"
+  },
+  "dependencies": {
+    "AriverApi": [],
+    "AriverRuntime": [],
+    "AriverWebSocket": []
+  },
+  "source": {
+    "http": "https://mpaas-ios.oss-cn-hangzhou.aliyuncs.com/mPaaS-SDK-Public/AriverDebug/1_0_0_261201112047.tar.gz"
+  }
+}

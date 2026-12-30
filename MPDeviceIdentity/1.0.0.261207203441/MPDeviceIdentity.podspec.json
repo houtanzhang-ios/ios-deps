@@ -1,0 +1,32 @@
+{
+  "name": "MPDeviceIdentity",
+  "version": "1.0.0.261207203441",
+  "summary": "MPDeviceIdentity - 支付宝钱包MPDeviceIdentity类库",
+  "homepage": "https://www.mpaas.com/",
+  "license": "MIT",
+  "authors": "mPaaS",
+  "platforms": {
+    "ios": "9.0"
+  },
+  "source": {
+    "http": "https://mpaas-ios.oss-cn-hangzhou.aliyuncs.com/mPaaS-SDK-Public/MPDeviceIdentity/1_0_0_261207203441.tar.gz"
+  },
+  "vendored_frameworks": "MPDeviceIdentity.framework",
+  "libraries": [
+    "c++",
+    "z",
+    "resolv"
+  ],
+  "resources": "MPDeviceIdentity.framework/*.bundle",
+  "frameworks": [
+    "UIKit",
+    "SystemConfiguration",
+    "CoreLocation",
+    "CoreTelephony"
+  ],
+  "preserve_paths": "MPDeviceIdentity.framework/*",
+  "requires_arc": true,
+  "xcconfig": {
+    "FRAMEWORK_SEARCH_PATHS": "$(PODS_ROOT)/MPDeviceIdentity"
+  }
+}

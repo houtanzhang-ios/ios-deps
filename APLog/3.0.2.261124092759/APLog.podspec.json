@@ -1,0 +1,22 @@
+{
+  "name": "APLog",
+  "version": "3.0.2.261124092759",
+  "summary": "APLog - 支付宝钱包APLog类库",
+  "description": "* Detail about this framework.",
+  "homepage": "https://www.mpaas.com/",
+  "license": "MIT",
+  "authors": "mPaaS",
+  "platforms": {
+    "ios": "5.0"
+  },
+  "source": {
+    "http": "https://mpaas-ios.oss-cn-hangzhou.aliyuncs.com/mPaaS-SDK-Public/APLog/3_0_2_261124092759.tar.gz"
+  },
+  "preserve_paths": "APLog.xcframework/**/*",
+  "resources": "APLog.xcframework/**/*.bundle",
+  "vendored_frameworks": "APLog.xcframework",
+  "requires_arc": true,
+  "xcconfig": {
+    "FRAMEWORK_SEARCH_PATHS": "$(PODS_ROOT)/APLog"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "name": "ZolozSensorServices",
+  "version": "1.0.0.261125190117",
+  "summary": "ZolozSensorServices - Zoloz General Purpose Mobile Sensor Services",
+  "homepage": "https://www.mpaas.com/",
+  "license": "MIT",
+  "authors": "mPaaS",
+  "platforms": {
+    "ios": "15.0"
+  },
+  "source": {
+    "http": "https://mpaas-ios.oss-cn-hangzhou.aliyuncs.com/mPaaS-SDK-Public/ZolozSensorServices/1_0_0_261125190117.tar.gz"
+  },
+  "vendored_frameworks": "ZolozSensorServices.framework",
+  "libraries": "c++",
+  "resources": "ZolozSensorServices.framework/*.bundle",
+  "frameworks": [
+    "Foundation",
+    "AVFoundation",
+    "UIKit",
+    "CoreMotion"
+  ],
+  "preserve_paths": "ZolozSensorServices.framework/*",
+  "requires_arc": true,
+  "xcconfig": {
+    "FRAMEWORK_SEARCH_PATHS": "$(PODS_ROOT)/ZolozSensorServices"
+  }
+}

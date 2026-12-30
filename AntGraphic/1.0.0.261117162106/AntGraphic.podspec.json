@@ -1,0 +1,20 @@
+{
+  "name": "AntGraphic",
+  "version": "1.0.0.261117162106",
+  "summary": "AntGraphic - 支付宝钱包AntGraphic类库",
+  "homepage": "https://www.mpaas.com/",
+  "license": "MIT",
+  "authors": "mPaaS",
+  "platforms": {
+    "ios": "5.0"
+  },
+  "source": {
+    "http": "https://mpaas-ios.oss-cn-hangzhou.aliyuncs.com/mPaaS-SDK-Public/AntGraphic/1_0_0_261117162106.tar.gz"
+  },
+  "vendored_frameworks": "AntGraphic.framework",
+  "preserve_paths": "AntGraphic.framework/*",
+  "requires_arc": true,
+  "dependencies": {
+    "AGSkia": []
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "name": "MPNebulaAdapter",
+  "version": "1.0.0.261130200023",
+  "summary": "MPNebulaAdapter - 支付宝钱包MPNebulaAdapter类库",
+  "homepage": "https://www.mpaas.com/",
+  "license": "MIT",
+  "authors": "mPaaS",
+  "platforms": {
+    "ios": "15.0"
+  },
+  "source": {
+    "http": "https://mpaas-ios.oss-cn-hangzhou.aliyuncs.com/mPaaS-SDK-Public/MPNebulaAdapter/1_0_0_261130200023.tar.gz"
+  },
+  "vendored_frameworks": "MPNebulaAdapter.framework",
+  "resources": "MPNebulaAdapter.framework/*.bundle",
+  "preserve_paths": "MPNebulaAdapter.framework/*",
+  "requires_arc": true,
+  "xcconfig": {
+    "FRAMEWORK_SEARCH_PATHS": "$(PODS_ROOT)/MPNebulaAdapter"
+  },
+  "dependencies": {
+    "NebulaSDK": [],
+    "NebulaAppManager": [],
+    "NebulamPaaSBiz": [],
+    "NebulaLogging": [],
+    "mPaas": [],
+    "APMobileNetwork": [],
+    "AntUI": [],
+    "APMobileFramework": [],
+    "NebulaKernel": [],
+    "NebulaHeader": [],
+    "APConfig": []
+  }
+}

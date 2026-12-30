@@ -1,0 +1,39 @@
+{
+  "name": "AOMPFileManager",
+  "version": "1.0.0.261130114358",
+  "summary": "AOMPFileManager - 支付宝钱包AOMPFileManager类库",
+  "homepage": "https://www.mpaas.com/",
+  "license": "MIT",
+  "authors": "mPaaS",
+  "platforms": {
+    "ios": "15.0"
+  },
+  "source": {
+    "http": "https://mpaas-ios.oss-cn-hangzhou.aliyuncs.com/mPaaS-SDK-Public/AOMPFileManager/1_0_0_261130114358.tar.gz"
+  },
+  "vendored_frameworks": "AOMPFileManager.framework",
+  "resources": "AOMPFileManager.framework/*.bundle",
+  "frameworks": "QuickLook",
+  "preserve_paths": "AOMPFileManager.framework/*",
+  "requires_arc": true,
+  "xcconfig": {
+    "FRAMEWORK_SEARCH_PATHS": "$(PODS_ROOT)/AOMPFileManager"
+  },
+  "dependencies": {
+    "Nebula": [],
+    "NebulaSDK": [],
+    "NebulaAppManager": [],
+    "NebulaPoseidon": [],
+    "APMultimedia": [],
+    "APMobileFramework": [],
+    "NebulaKernel": [],
+    "NebulaTinyAppDebug": [],
+    "MPDataCenter": [],
+    "APConfig": [],
+    "APMobileNetwork": [],
+    "MASSProxy": [],
+    "TinyAppCommon": [],
+    "APMVideo": [],
+    "mPaas": []
+  }
+}

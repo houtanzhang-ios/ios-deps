@@ -1,0 +1,27 @@
+{
+  "name": "APBToygerFacade",
+  "version": "1.0.0.261222100738",
+  "summary": "APBToygerFacade - 支付宝钱包APBToygerFacade类库",
+  "homepage": "https://www.mpaas.com/",
+  "license": "MIT",
+  "authors": "mPaaS",
+  "platforms": {
+    "ios": "8.0"
+  },
+  "source": {
+    "http": "https://mpaas-ios.oss-cn-hangzhou.aliyuncs.com/mPaaS-SDK-Public/APBToygerFacade/1_0_0_261222100738.tar.gz"
+  },
+  "vendored_frameworks": "APBToygerFacade.framework",
+  "resources": "APBToygerFacade.framework/*.bundle",
+  "preserve_paths": "APBToygerFacade.framework/*",
+  "requires_arc": true,
+  "xcconfig": {
+    "FRAMEWORK_SEARCH_PATHS": "$(PODS_ROOT)/APBToygerFacade"
+  },
+  "dependencies": {
+    "BioAuthEngine": [],
+    "ToygerService": [],
+    "ZolozUtility": [],
+    "ZolozOpenPlatformBuild": []
+  }
+}

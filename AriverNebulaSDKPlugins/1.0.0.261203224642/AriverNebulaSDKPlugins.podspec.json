@@ -1,0 +1,32 @@
+{
+  "name": "AriverNebulaSDKPlugins",
+  "version": "1.0.0.261203224642",
+  "summary": "AriverNebulaSDKPlugins - 支付宝钱包AriverNebulaSDKPlugins类库",
+  "description": "* Detail about this framework.",
+  "homepage": "https://www.mpaas.com/",
+  "license": "MIT",
+  "authors": "mPaaS",
+  "platforms": {
+    "ios": "5.0"
+  },
+  "source": {
+    "http": "https://mpaas-ios.oss-cn-hangzhou.aliyuncs.com/mPaaS-SDK-Public/AriverNebulaSDKPlugins/1_0_0_261203224642.tar.gz"
+  },
+  "preserve_paths": "AriverNebulaSDKPlugins.xcframework/**/*",
+  "resources": "AriverNebulaSDKPlugins.xcframework/**/*.bundle",
+  "dependencies": {
+    "APMobileNetwork": [],
+    "MPDataCenter": [],
+    "APCommonUI": [],
+    "APMobileFramework": [],
+    "mPaas": [],
+    "APOpenSSL": [],
+    "NebulaHeader": [],
+    "mPaaSHeader": []
+  },
+  "vendored_frameworks": "AriverNebulaSDKPlugins.xcframework",
+  "requires_arc": true,
+  "xcconfig": {
+    "FRAMEWORK_SEARCH_PATHS": "$(PODS_ROOT)/AriverNebulaSDKPlugins"
+  }
+}

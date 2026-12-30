@@ -1,0 +1,37 @@
+{
+  "name": "APMap",
+  "version": "1.1.0.261130201605",
+  "summary": "APMap - Mobile Framework",
+  "homepage": "https://www.mpaas.com/",
+  "license": "MIT",
+  "authors": "mPaaS",
+  "platforms": {
+    "ios": "5.0"
+  },
+  "source": {
+    "http": "https://mpaas-ios.oss-cn-hangzhou.aliyuncs.com/mPaaS-SDK-Public/APMap/1_1_0_261130201605.tar.gz"
+  },
+  "vendored_frameworks": "APMap.framework",
+  "resources": "APMap.framework/*.bundle",
+  "preserve_paths": "APMap.framework/*",
+  "requires_arc": true,
+  "xcconfig": {
+    "FRAMEWORK_SEARCH_PATHS": "$(PODS_ROOT)/APMap"
+  },
+  "dependencies": {
+    "APMobileFramework": [],
+    "APMobileNetwork": [],
+    "APRemoteLogging": [],
+    "AMapSearchKit": [],
+    "MAMapKit": [],
+    "APCommonUI": [],
+    "AMapFoundationKit": [],
+    "APLog": [],
+    "APMobileLBS": [],
+    "AntUI": [],
+    "mPaas": [],
+    "SPMTracker": [],
+    "MBProgressHUD": [],
+    "mPaaSHeader": []
+  }
+}

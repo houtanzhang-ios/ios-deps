@@ -1,0 +1,30 @@
+{
+  "name": "APMTTS",
+  "version": "1.0.0.260123163433",
+  "summary": "APMTTS - 支付宝钱包APMTTS类库",
+  "description": "* Detail about this framework.",
+  "homepage": "https://www.mpaas.com/",
+  "license": "MIT",
+  "authors": "mPaaS",
+  "platforms": {
+    "ios": "5.0"
+  },
+  "source": {
+    "http": "https://mpaas-ios.oss-cn-hangzhou.aliyuncs.com/mPaaS-SDK-Public/APMTTS/1_0_0_260123163433.tar.gz"
+  },
+  "preserve_paths": "APMTTS.framework/*",
+  "resources": "APMTTS.framework/*.bundle",
+  "dependencies": {
+    "APMultimedia": [],
+    "APMUtils": [],
+    "APLongLinkService": [],
+    "SocketRocket": [],
+    "APLog": [],
+    "APMAudio": []
+  },
+  "vendored_frameworks": "APMTTS.framework",
+  "requires_arc": true,
+  "xcconfig": {
+    "FRAMEWORK_SEARCH_PATHS": "$(PODS_ROOT)/APMTTS"
+  }
+}

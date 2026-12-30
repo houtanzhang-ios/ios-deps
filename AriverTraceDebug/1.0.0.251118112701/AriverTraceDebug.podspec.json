@@ -1,0 +1,26 @@
+{
+  "name": "AriverTraceDebug",
+  "version": "1.0.0.251118112701",
+  "summary": "AriverTraceDebug - AriverTraceDebug",
+  "homepage": "https://www.mpaas.com/",
+  "license": "MIT",
+  "authors": "mPaaS",
+  "platforms": {
+    "ios": "8.0"
+  },
+  "vendored_frameworks": "AriverTraceDebug.framework",
+  "preserve_paths": "AriverTraceDebug.framework/*",
+  "requires_arc": true,
+  "xcconfig": {
+    "FRAMEWORK_SEARCH_PATHS": "$(PODS_ROOT)/AriverTraceDebug"
+  },
+  "dependencies": {
+    "AriverKernel": [],
+    "AriverApp": [],
+    "AriverWebSocket": [],
+    "AriverApi": []
+  },
+  "source": {
+    "http": "https://mpaas-ios.oss-cn-hangzhou.aliyuncs.com/mPaaS-SDK-Public/AriverTraceDebug/1_0_0_251118112701.tar.gz"
+  }
+}

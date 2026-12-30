@@ -1,0 +1,33 @@
+{
+  "name": "MPCubeAdapter",
+  "version": "1.0.0.261127121124",
+  "summary": "MPCubeAdapter - 支付宝钱包MPCubeAdapter类库",
+  "description": "* Detail about this framework.",
+  "homepage": "https://www.mpaas.com/",
+  "license": "MIT",
+  "authors": "mPaaS",
+  "platforms": {
+    "ios": "5.0"
+  },
+  "source": {
+    "http": "https://mpaas-ios.oss-cn-hangzhou.aliyuncs.com/mPaaS-SDK-Public/MPCubeAdapter/1_0_0_261127121124.tar.gz",
+    "type": "tgz",
+    "sha256": "6305fe7ccbaed228f05b0c642d90b99b92ed93fca8c1c73ccde489c7f13cb94b"
+  },
+  "preserve_paths": "{Products/,}MPCubeAdapter.framework/*",
+  "dependencies": {
+    "mPaas": [],
+    "APLog": [],
+    "SDWebImage": [],
+    "CubeCrystal": [
+      "= 1.0.0.261127120445"
+    ],
+    "APOpenSSL": [],
+    "APMobileNetwork": []
+  },
+  "vendored_frameworks": "{Products/,}MPCubeAdapter.framework",
+  "requires_arc": true,
+  "xcconfig": {
+    "FRAMEWORK_SEARCH_PATHS": "$(PODS_ROOT)/MPCubeAdapter"
+  }
+}

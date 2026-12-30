@@ -1,0 +1,27 @@
+{
+  "name": "APMobileFramework",
+  "version": "1.0.0.261224211311",
+  "summary": "APMobileFramework - Mobile Framework",
+  "homepage": "https://www.mpaas.com/",
+  "license": "MIT",
+  "authors": "mPaaS",
+  "platforms": {
+    "ios": "15.0"
+  },
+  "source": {
+    "http": "https://mpaas-ios.oss-cn-hangzhou.aliyuncs.com/mPaaS-SDK-Public/APMobileFramework/1_0_0_261224211311.tar.gz"
+  },
+  "vendored_frameworks": "APMobileFramework.xcframework",
+  "resources": "APMobileFramework.xcframework/**/*.bundle",
+  "frameworks": "UserNotifications",
+  "preserve_paths": "APMobileFramework.xcframework/**/*",
+  "requires_arc": true,
+  "xcconfig": {
+    "FRAMEWORK_SEARCH_PATHS": "$(PODS_ROOT)/APMobileFramework"
+  },
+  "dependencies": {
+    "mPaas": [],
+    "APLog": [],
+    "APRemoteLogging": []
+  }
+}

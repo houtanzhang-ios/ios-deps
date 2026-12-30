@@ -1,0 +1,21 @@
+{
+  "name": "MJRefresh",
+  "version": "1.0.0.261125182046",
+  "summary": "MJRefresh - 支付宝钱包MJRefresh类库",
+  "homepage": "https://www.mpaas.com/",
+  "license": "MIT",
+  "authors": "mPaaS",
+  "platforms": {
+    "ios": "5.0"
+  },
+  "source": {
+    "http": "https://mpaas-ios.oss-cn-hangzhou.aliyuncs.com/mPaaS-SDK-Public/MJRefresh/1_0_0_261125182046.tar.gz"
+  },
+  "vendored_frameworks": "MJRefresh.framework",
+  "resources": "MJRefresh.framework/*.bundle",
+  "preserve_paths": "MJRefresh.framework/*",
+  "requires_arc": true,
+  "xcconfig": {
+    "FRAMEWORK_SEARCH_PATHS": "$(PODS_ROOT)/MJRefresh"
+  }
+}

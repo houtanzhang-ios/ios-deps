@@ -1,0 +1,33 @@
+{
+  "name": "CubeKernel",
+  "version": "1.0.0.261126141839",
+  "summary": "AI卡片引擎 iOS 渲染内核。",
+  "homepage": "https://www.mpaas.com/",
+  "authors": "mPaaS",
+  "platforms": {
+    "ios": "15.0"
+  },
+  "vendored_frameworks": "**/*.xcframework",
+  "libraries": [
+    "c++",
+    "z",
+    "sqlite3"
+  ],
+  "resources": "**/CubeKit.bundle",
+  "frameworks": [
+    "Foundation",
+    "UIKit",
+    "CoreGraphics",
+    "CoreText",
+    "QuartzCore",
+    "ImageIO",
+    "JavaScriptCore"
+  ],
+  "user_target_xcconfig": {
+    "OTHER_LDFLAGS": "$(inherited) -ObjC -Wl,-dead_strip"
+  },
+  "source": {
+    "http": "https://mpaas-ios.oss-cn-hangzhou.aliyuncs.com/mPaaS-SDK-Public/CubeKernel/1_0_0_261126141839.tar.gz"
+  },
+  "license": "MIT"
+}

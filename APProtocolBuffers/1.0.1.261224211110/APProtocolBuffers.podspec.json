@@ -1,0 +1,20 @@
+{
+  "name": "APProtocolBuffers",
+  "version": "1.0.1.261224211110",
+  "summary": "APProtocolBuffers - 支付宝钱包APProtocolBuffers类库",
+  "homepage": "https://www.mpaas.com/",
+  "license": "MIT",
+  "authors": "mPaaS",
+  "platforms": {
+    "ios": "15.0"
+  },
+  "source": {
+    "http": "https://mpaas-ios.oss-cn-hangzhou.aliyuncs.com/mPaaS-SDK-Public/APProtocolBuffers/1_0_1_261224211110.tar.gz"
+  },
+  "vendored_frameworks": "APProtocolBuffers.xcframework",
+  "preserve_paths": "APProtocolBuffers.xcframework/**/*",
+  "requires_arc": true,
+  "xcconfig": {
+    "FRAMEWORK_SEARCH_PATHS": "$(PODS_ROOT)/APProtocolBuffers"
+  }
+}

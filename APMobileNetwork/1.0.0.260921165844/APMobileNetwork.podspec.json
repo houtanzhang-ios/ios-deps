@@ -1,0 +1,23 @@
+{
+  "name": "APMobileNetwork",
+  "version": "1.0.0.260921165844",
+  "summary": "APMobileNetwork - A set of classes for network access",
+  "homepage": "https://www.mpaas.com/",
+  "license": "MIT",
+  "authors": "mPaaS",
+  "platforms": {
+    "ios": "5.0"
+  },
+  "source": {
+    "http": "https://mpaas-ios.oss-cn-hangzhou.aliyuncs.com/mPaaS-SDK-Public/APMobileNetwork/1_0_0_260921165844.tar.gz"
+  },
+  "vendored_frameworks": "APMobileNetwork.framework",
+  "resources": "APMobileNetwork.framework/*.bundle",
+  "frameworks": "CoreMotion",
+  "preserve_paths": "APMobileNetwork.framework/*",
+  "requires_arc": true,
+  "dependencies": {
+    "mPaas": [],
+    "MPSignatureAdapter": []
+  }
+}

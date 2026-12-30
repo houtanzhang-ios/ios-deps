@@ -1,0 +1,24 @@
+{
+  "name": "MPZolozAdapter",
+  "version": "1.0.0.261127154025",
+  "summary": "MPZolozAdapter - 支付宝钱包MPZolozAdapter类库",
+  "homepage": "https://www.mpaas.com/",
+  "license": "MIT",
+  "authors": "mPaaS",
+  "platforms": {
+    "ios": "5.0"
+  },
+  "source": {
+    "http": "https://mpaas-ios.oss-cn-hangzhou.aliyuncs.com/mPaaS-SDK-Public/MPZolozAdapter/1_0_0_261127154025.tar.gz"
+  },
+  "vendored_frameworks": "MPZolozAdapter.framework",
+  "resources": "MPZolozAdapter.framework/*.bundle",
+  "preserve_paths": "MPZolozAdapter.framework/*",
+  "requires_arc": true,
+  "xcconfig": {
+    "FRAMEWORK_SEARCH_PATHS": "$(PODS_ROOT)/MPZolozAdapter"
+  },
+  "dependencies": {
+    "zolozIdentitySDK": []
+  }
+}

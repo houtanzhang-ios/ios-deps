@@ -1,0 +1,33 @@
+{
+  "name": "uep",
+  "version": "1.0.0.261130161054",
+  "summary": "uep - 支付宝钱包uep类库",
+  "description": "* Detail about this framework.",
+  "homepage": "https://www.mpaas.com/",
+  "license": "MIT",
+  "authors": "mPaaS",
+  "platforms": {
+    "ios": "5.0"
+  },
+  "source": {
+    "http": "https://mpaas-ios.oss-cn-hangzhou.aliyuncs.com/mPaaS-SDK-Public/uep/1_0_0_261130161054.tar.gz"
+  },
+  "preserve_paths": "uep.xcframework/**/*",
+  "resources": "uep.xcframework/**/*.bundle",
+  "dependencies": {
+    "APMobileFramework": [],
+    "APRemoteLogging": [],
+    "APProtocolBuffers": [],
+    "APLog": [],
+    "mPaas": [],
+    "AUBase": [],
+    "AntUIKit": [],
+    "MPDataCenter": [],
+    "SPMTracker": []
+  },
+  "vendored_frameworks": "uep.xcframework",
+  "requires_arc": true,
+  "xcconfig": {
+    "FRAMEWORK_SEARCH_PATHS": "$(PODS_ROOT)/uep"
+  }
+}

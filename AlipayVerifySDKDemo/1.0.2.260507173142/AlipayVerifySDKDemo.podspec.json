@@ -1,0 +1,22 @@
+{
+  "name": "AlipayVerifySDKDemo",
+  "version": "1.0.2.260507173142",
+  "summary": "AlipayVerifySDKDemo",
+  "description": "钱包AlipayVerifySDKDemo",
+  "homepage": "https://www.mpaas.com/",
+  "license": "MIT",
+  "authors": "mPaaS",
+  "platforms": {
+    "ios": "5.0"
+  },
+  "dependencies": {
+    "MPOpenFaceDemo": [],
+    "ZolozIdentityManager": [],
+    "AlipayVerifySDK": [],
+    "MPAntLocalNumberDemo": []
+  },
+  "source": {
+    "http": "https://mpaas-ios.oss-cn-hangzhou.aliyuncs.com/mPaaS-SDK-Public/AlipayVerifySDKDemo/1_0_2_260507173142.tar.gz"
+  },
+  "preserve_paths": "Portal/*"
+}

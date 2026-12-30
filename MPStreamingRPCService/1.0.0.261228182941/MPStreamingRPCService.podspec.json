@@ -1,0 +1,30 @@
+{
+  "name": "MPStreamingRPCService",
+  "version": "1.0.0.261228182941",
+  "summary": "MPStreamingRPCService - 支付宝钱包MPStreamingRPCService类库",
+  "homepage": "https://www.mpaas.com/",
+  "license": "MIT",
+  "authors": "mPaaS",
+  "platforms": {
+    "ios": "15.0"
+  },
+  "source": {
+    "http": "https://mpaas-ios.oss-cn-hangzhou.aliyuncs.com/mPaaS-SDK-Public/MPStreamingRPCService/1_0_0_261228182941.tar.gz"
+  },
+  "vendored_frameworks": "MPStreamingRPCService.framework",
+  "resources": "MPStreamingRPCService.framework/*.bundle",
+  "frameworks": [
+    "Foundation",
+    "CoreFoundation"
+  ],
+  "preserve_paths": "MPStreamingRPCService.framework/*",
+  "requires_arc": true,
+  "xcconfig": {
+    "FRAMEWORK_SEARCH_PATHS": "$(PODS_ROOT)/MPStreamingRPCService"
+  },
+  "dependencies": {
+    "mPaas": [],
+    "MPSignatureAdapter": [],
+    "MPaaSCryptoSDK": []
+  }
+}

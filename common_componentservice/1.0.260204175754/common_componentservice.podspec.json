@@ -1,0 +1,22 @@
+{
+  "name": "common_componentservice",
+  "version": "1.0.260204175754",
+  "summary": "common_componentservice - 支付宝钱包common_componentservice类库",
+  "description": "* Detail about this framework.",
+  "homepage": "https://www.mpaas.com/",
+  "license": "MIT",
+  "authors": "mPaaS",
+  "platforms": {
+    "ios": "5.0"
+  },
+  "source": {
+    "http": "https://mpaas-ios.oss-cn-hangzhou.aliyuncs.com/mPaaS-SDK-Public/common_componentservice/1_0_260204175754.tar.gz"
+  },
+  "preserve_paths": "common_componentservice.framework/*",
+  "resources": "common_componentservice.framework/*.bundle",
+  "vendored_frameworks": "common_componentservice.framework",
+  "requires_arc": true,
+  "xcconfig": {
+    "FRAMEWORK_SEARCH_PATHS": "$(PODS_ROOT)/common_componentservice"
+  }
+}

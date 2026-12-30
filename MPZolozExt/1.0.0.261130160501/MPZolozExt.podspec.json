@@ -1,0 +1,25 @@
+{
+  "name": "MPZolozExt",
+  "version": "1.0.0.261130160501",
+  "summary": "MPZolozExt - 支付宝钱包MPZolozExt类库",
+  "homepage": "https://www.mpaas.com/",
+  "license": "MIT",
+  "authors": "mPaaS",
+  "platforms": {
+    "ios": "5.0"
+  },
+  "source": {
+    "http": "https://mpaas-ios.oss-cn-hangzhou.aliyuncs.com/mPaaS-SDK-Public/MPZolozExt/1_0_0_261130160501.tar.gz"
+  },
+  "vendored_frameworks": "MPZolozExt.framework",
+  "preserve_paths": "MPZolozExt.framework/*",
+  "requires_arc": true,
+  "xcconfig": {
+    "FRAMEWORK_SEARCH_PATHS": "$(PODS_ROOT)/MPZolozExt"
+  },
+  "dependencies": {
+    "zolozIdentitySDK": [],
+    "APRemoteLogging": [],
+    "mPaas": []
+  }
+}

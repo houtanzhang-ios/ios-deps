@@ -1,0 +1,20 @@
+{
+  "name": "APOpenSDK",
+  "version": "1.0.0.261201173520",
+  "summary": "APOpenSDK - 支付宝钱包APOpenSDK类库",
+  "homepage": "https://www.mpaas.com/",
+  "license": "MIT",
+  "authors": "mPaaS",
+  "platforms": {
+    "ios": "15.0"
+  },
+  "source": {
+    "http": "https://mpaas-ios.oss-cn-hangzhou.aliyuncs.com/mPaaS-SDK-Public/APOpenSDK/1_0_0_261201173520.tar.gz"
+  },
+  "vendored_frameworks": "APOpenSDK.xcframework",
+  "preserve_paths": "APOpenSDK.xcframework/*",
+  "requires_arc": true,
+  "xcconfig": {
+    "FRAMEWORK_SEARCH_PATHS": "$(PODS_ROOT)/APOpenSDK"
+  }
+}

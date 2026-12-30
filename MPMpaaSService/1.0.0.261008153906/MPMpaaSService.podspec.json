@@ -1,0 +1,26 @@
+{
+  "name": "MPMpaaSService",
+  "version": "1.0.0.261008153906",
+  "summary": "MPMpaaSService - 支付宝钱包MPMpaaSService类库",
+  "homepage": "https://www.mpaas.com/",
+  "license": "MIT",
+  "authors": "mPaaS",
+  "platforms": {
+    "ios": "5.0"
+  },
+  "source": {
+    "http": "https://mpaas-ios.oss-cn-hangzhou.aliyuncs.com/mPaaS-SDK-Public/MPMpaaSService/1_0_0_261008153906.tar.gz"
+  },
+  "vendored_frameworks": "MPMpaaSService.framework",
+  "resources": "MPMpaaSService.framework/*.bundle",
+  "preserve_paths": "MPMpaaSService.framework/*",
+  "requires_arc": true,
+  "dependencies": {
+    "APMobileNetwork": [],
+    "APRemoteLogging": [],
+    "mPaas": [],
+    "APLog": [],
+    "APProtocolBuffers": [],
+    "mPaaSHeader": []
+  }
+}

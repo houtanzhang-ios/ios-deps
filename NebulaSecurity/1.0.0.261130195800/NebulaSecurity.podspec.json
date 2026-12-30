@@ -1,0 +1,30 @@
+{
+  "name": "NebulaSecurity",
+  "version": "1.0.0.261130195800",
+  "summary": "NebulaSecurity - 支付宝钱包NebulaSecurity类库",
+  "homepage": "https://www.mpaas.com/",
+  "license": "MIT",
+  "authors": "mPaaS",
+  "platforms": {
+    "ios": "15.0"
+  },
+  "source": {
+    "http": "https://mpaas-ios.oss-cn-hangzhou.aliyuncs.com/mPaaS-SDK-Public/NebulaSecurity/1_0_0_261130195800.tar.gz"
+  },
+  "vendored_frameworks": "NebulaSecurity.framework",
+  "resources": "NebulaSecurity.framework/*.bundle",
+  "preserve_paths": "NebulaSecurity.framework/*",
+  "requires_arc": true,
+  "xcconfig": {
+    "FRAMEWORK_SEARCH_PATHS": "$(PODS_ROOT)/NebulaSecurity"
+  },
+  "dependencies": {
+    "APMobileNetwork": [],
+    "APMobileFramework": [],
+    "Nebula": [],
+    "NebulaSDK": [],
+    "TinyAppCommon": [],
+    "MPDataCenter": [],
+    "mPaas": []
+  }
+}

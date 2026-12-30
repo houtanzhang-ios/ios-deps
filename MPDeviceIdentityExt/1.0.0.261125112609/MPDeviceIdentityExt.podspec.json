@@ -1,0 +1,31 @@
+{
+  "name": "MPDeviceIdentityExt",
+  "version": "1.0.0.261125112609",
+  "summary": "MPDeviceIdentityExt - 支付宝钱包MPDeviceIdentityExt类库",
+  "homepage": "https://www.mpaas.com/",
+  "license": "MIT",
+  "authors": "mPaaS",
+  "platforms": {
+    "ios": "9.0"
+  },
+  "source": {
+    "http": "https://mpaas-ios.oss-cn-hangzhou.aliyuncs.com/mPaaS-SDK-Public/MPDeviceIdentityExt/1_0_0_261125112609.tar.gz"
+  },
+  "vendored_frameworks": "MPDeviceIdentityExt.framework",
+  "libraries": [
+    "c++",
+    "z"
+  ],
+  "resources": "MPDeviceIdentityExt.framework/*.bundle",
+  "frameworks": [
+    "UIKit",
+    "SystemConfiguration",
+    "CoreLocation",
+    "CoreTelephony"
+  ],
+  "preserve_paths": "MPDeviceIdentityExt.framework/*",
+  "requires_arc": true,
+  "xcconfig": {
+    "FRAMEWORK_SEARCH_PATHS": "$(PODS_ROOT)/MPDeviceIdentityExt"
+  }
+}

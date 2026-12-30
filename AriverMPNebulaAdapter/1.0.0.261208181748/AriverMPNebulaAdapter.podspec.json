@@ -1,0 +1,39 @@
+{
+  "name": "AriverMPNebulaAdapter",
+  "version": "1.0.0.261208181748",
+  "summary": "AriverMPNebulaAdapter - 支付宝钱包AriverMPNebulaAdapter类库",
+  "description": "* Detail about this framework.",
+  "homepage": "https://www.mpaas.com/",
+  "license": "MIT",
+  "authors": "mPaaS",
+  "platforms": {
+    "ios": "5.0"
+  },
+  "source": {
+    "http": "https://mpaas-ios.oss-cn-hangzhou.aliyuncs.com/mPaaS-SDK-Public/AriverMPNebulaAdapter/1_0_0_261208181748.tar.gz"
+  },
+  "preserve_paths": "AriverMPNebulaAdapter.xcframework/**/*",
+  "resources": "AriverMPNebulaAdapter.xcframework/**/*.bundle",
+  "dependencies": {
+    "AriverNebula": [],
+    "AriverNebulaSDK": [],
+    "AriverNebulaAppManager": [],
+    "AriverNebulamPaaSBiz": [],
+    "AriverNebulaLogging": [],
+    "mPaas": [],
+    "APMobileNetwork": [],
+    "AntUI": [],
+    "APMobileFramework": [],
+    "AriverNebulaKernel": [],
+    "NebulaHeader": [],
+    "APConfig": [],
+    "NBInside": [],
+    "NebulaResource": []
+  },
+  "vendored_frameworks": "AriverMPNebulaAdapter.xcframework",
+  "requires_arc": true,
+  "xcconfig": {
+    "FRAMEWORK_SEARCH_PATHS[sdk=iphoneos*]": "$(inherited) \"$(PODS_ROOT)/AriverMPNebulaAdapter/AriverMPNebulaAdapter.xcframework/ios-arm64\" \"$(PODS_ROOT)/AriverMPNebulaAdapter\"",
+    "FRAMEWORK_SEARCH_PATHS[sdk=iphonesimulator*]": "$(inherited) \"$(PODS_ROOT)/AriverMPNebulaAdapter/AriverMPNebulaAdapter.xcframework/ios-arm64-simulator\" \"$(PODS_ROOT)/AriverMPNebulaAdapter\""
+  }
+}

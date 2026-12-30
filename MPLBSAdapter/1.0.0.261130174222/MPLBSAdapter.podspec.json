@@ -1,0 +1,25 @@
+{
+  "name": "MPLBSAdapter",
+  "version": "1.0.0.261130174222",
+  "summary": "定位adapter",
+  "homepage": "https://www.mpaas.com/",
+  "license": "MIT",
+  "authors": "mPaaS",
+  "platforms": {
+    "ios": "8.0"
+  },
+  "source": {
+    "http": "https://mpaas-ios.oss-cn-hangzhou.aliyuncs.com/mPaaS-SDK-Public/MPLBSAdapter/1_0_0_261130174222.tar.gz"
+  },
+  "vendored_frameworks": "MPLBSAdapter.framework",
+  "libraries": [
+    "z",
+    "c++"
+  ],
+  "resources": "MPLBSAdapter.framework/*.bundle",
+  "preserve_paths": "MPLBSAdapter.framework/*",
+  "requires_arc": true,
+  "dependencies": {
+    "APMobileLBS": []
+  }
+}

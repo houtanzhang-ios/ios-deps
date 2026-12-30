@@ -1,0 +1,28 @@
+{
+  "name": "MPMarkDownAdapter",
+  "version": "1.0.0.261130111107",
+  "summary": "MPMarkDownAdapter - 支付宝钱包MPMarkDownAdapter类库",
+  "homepage": "https://www.mpaas.com/",
+  "license": "MIT",
+  "authors": "mPaaS",
+  "platforms": {
+    "ios": "5.0"
+  },
+  "source": {
+    "http": "https://mpaas-ios.oss-cn-hangzhou.aliyuncs.com/mPaaS-SDK-Public/MPMarkDownAdapter/1_0_0_261130111107.tar.gz"
+  },
+  "vendored_frameworks": "MPMarkDownAdapter.framework",
+  "resources": "MPMarkDownAdapter.framework/*.bundle",
+  "preserve_paths": "MPMarkDownAdapter.framework/*",
+  "requires_arc": true,
+  "xcconfig": {
+    "FRAMEWORK_SEARCH_PATHS": "$(PODS_ROOT)/MPMarkDownAdapter"
+  },
+  "dependencies": {
+    "MPCubeAdapter": [],
+    "mPaas": [],
+    "APLog": [],
+    "AntCube": [],
+    "AntMarkdown": []
+  }
+}

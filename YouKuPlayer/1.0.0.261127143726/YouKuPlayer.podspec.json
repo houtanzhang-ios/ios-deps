@@ -1,0 +1,35 @@
+{
+  "name": "YouKuPlayer",
+  "version": "1.0.0.261127143726",
+  "summary": "YouKuPlayer - 支付宝钱包YouKuPlayer类库",
+  "homepage": "https://www.mpaas.com/",
+  "license": "MIT",
+  "authors": "mPaaS",
+  "platforms": {
+    "ios": "5.0"
+  },
+  "source": {
+    "http": "https://mpaas-ios.oss-cn-hangzhou.aliyuncs.com/mPaaS-SDK-Public/YouKuPlayer/1_0_0_261127143726.tar.gz"
+  },
+  "vendored_frameworks": "YouKuPlayer.framework",
+  "resources": "YouKuPlayer.framework/*.bundle",
+  "frameworks": [
+    "AudioToolBox",
+    "CoreMedia",
+    "VideoToolbox",
+    "AVFoundation",
+    "GLKit"
+  ],
+  "preserve_paths": "YouKuPlayer.framework/*",
+  "requires_arc": true,
+  "xcconfig": {
+    "FRAMEWORK_SEARCH_PATHS": "$(PODS_ROOT)/YouKuPlayer"
+  },
+  "dependencies": {
+    "APMobileNetwork": [],
+    "APMobileFramework": [],
+    "BeeYouKuUPS": [],
+    "APConfig": [],
+    "FFMpeg": []
+  }
+}

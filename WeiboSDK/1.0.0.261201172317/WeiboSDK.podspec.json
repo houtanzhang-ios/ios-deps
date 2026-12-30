@@ -1,0 +1,21 @@
+{
+  "name": "WeiboSDK",
+  "version": "1.0.0.261201172317",
+  "summary": "WeiboSDK - 支付宝钱包WeiboSDK类库",
+  "homepage": "https://www.mpaas.com/",
+  "license": "MIT",
+  "authors": "mPaaS",
+  "platforms": {
+    "ios": "15.0"
+  },
+  "source": {
+    "http": "https://mpaas-ios.oss-cn-hangzhou.aliyuncs.com/mPaaS-SDK-Public/WeiboSDK/1_0_0_261201172317.tar.gz"
+  },
+  "vendored_frameworks": "WeiboSDK.xcframework",
+  "resources": "WeiboSDK.xcframework/*.bundle",
+  "preserve_paths": "WeiboSDK.xcframework/*",
+  "requires_arc": true,
+  "xcconfig": {
+    "FRAMEWORK_SEARCH_PATHS": "$(PODS_ROOT)/WeiboSDK"
+  }
+}

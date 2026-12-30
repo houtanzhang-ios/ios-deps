@@ -1,0 +1,27 @@
+{
+  "name": "AriverNebulaKernel",
+  "version": "1.0.0.261203120740",
+  "summary": "AriverNebulaKernel - AriverNebulaKernel",
+  "description": "* Detail about this framework.",
+  "homepage": "https://www.mpaas.com/",
+  "license": "MIT",
+  "authors": "mPaaS",
+  "platforms": {
+    "ios": "8.0"
+  },
+  "source": {
+    "http": "https://mpaas-ios.oss-cn-hangzhou.aliyuncs.com/mPaaS-SDK-Public/AriverNebulaKernel/1_0_0_261203120740.tar.gz"
+  },
+  "preserve_paths": "AriverNebulaKernel.xcframework/**/*",
+  "resources": "AriverNebulaKernel.xcframework/**/*.bundle",
+  "dependencies": {
+    "AriverNebulaPoseidon": [],
+    "AriverKernel": [],
+    "AriverApp": []
+  },
+  "vendored_frameworks": "AriverNebulaKernel.xcframework",
+  "requires_arc": true,
+  "xcconfig": {
+    "FRAMEWORK_SEARCH_PATHS": "$(PODS_ROOT)/AriverNebulaKernel"
+  }
+}

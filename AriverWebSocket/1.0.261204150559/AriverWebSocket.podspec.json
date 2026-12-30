@@ -1,0 +1,32 @@
+{
+  "name": "AriverWebSocket",
+  "version": "1.0.261204150559",
+  "summary": "AriverWebSocket - 支付宝钱包AriverWebSocket类库",
+  "description": "* Detail about this framework.",
+  "homepage": "https://www.mpaas.com/",
+  "license": "MIT",
+  "authors": "mPaaS",
+  "platforms": {
+    "ios": "8.0"
+  },
+  "source": {
+    "http": "https://mpaas-ios.oss-cn-hangzhou.aliyuncs.com/mPaaS-SDK-Public/AriverWebSocket/1_0_261204150559.tar.gz"
+  },
+  "prefix_header_file": "SupportingFiles/AriverWebSocket-Prefix.pch",
+  "exclude_files": "Classes/Exclude",
+  "preserve_paths": "AriverWebSocket.xcframework/**/*",
+  "header_dir": "AriverWebSocket",
+  "dependencies": {
+    "AriverKernel": [],
+    "AriverConfig": [],
+    "AriverResource": [],
+    "AriverApp": [],
+    "AriverRuntime": [],
+    "SocketRocket": []
+  },
+  "vendored_frameworks": "AriverWebSocket.xcframework",
+  "requires_arc": true,
+  "xcconfig": {
+    "FRAMEWORK_SEARCH_PATHS": "$(PODS_ROOT)/AriverWebSocket"
+  }
+}

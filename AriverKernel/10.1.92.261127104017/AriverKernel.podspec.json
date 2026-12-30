@@ -1,0 +1,24 @@
+{
+  "name": "AriverKernel",
+  "version": "10.1.92.261127104017",
+  "summary": "AriverKernel - 支付宝钱包AriverKernel类库",
+  "homepage": "https://www.mpaas.com/",
+  "license": "MIT",
+  "authors": "mPaaS",
+  "platforms": {
+    "ios": "8.0"
+  },
+  "vendored_frameworks": "AriverKernel.framework",
+  "resources": [
+    "AriverKernel.framework/*.bundle",
+    "Resources/*.bundle"
+  ],
+  "preserve_paths": "AriverKernel.framework/*",
+  "requires_arc": true,
+  "xcconfig": {
+    "FRAMEWORK_SEARCH_PATHS": "$(PODS_ROOT)/AriverKernel"
+  },
+  "source": {
+    "http": "https://mpaas-ios.oss-cn-hangzhou.aliyuncs.com/mPaaS-SDK-Public/AriverKernel/10_1_92_261127104017.tar.gz"
+  }
+}

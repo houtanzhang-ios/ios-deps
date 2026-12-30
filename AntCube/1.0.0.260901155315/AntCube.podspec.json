@@ -1,0 +1,33 @@
+{
+  "name": "AntCube",
+  "version": "1.0.0.260901155315",
+  "summary": "AntCube - 支付宝钱包CubeKit引擎",
+  "homepage": "https://www.mpaas.com/",
+  "license": "MIT",
+  "authors": "mPaaS",
+  "platforms": {
+    "ios": "8.0"
+  },
+  "source": {
+    "http": "https://mpaas-ios.oss-cn-hangzhou.aliyuncs.com/mPaaS-SDK-Public/AntCube/1_0_0_260901155315.tar.gz"
+  },
+  "vendored_frameworks": [
+    "AntCube.framework",
+    "CubeKit.framework",
+    "CubeBridge.framework",
+    "CubeCore.framework",
+    "CubePlatform.framework",
+    "RocketUI.framework"
+  ],
+  "resources": [
+    "CubeKit.framework/*.bundle",
+    "AntCube.framework/*.bundle"
+  ],
+  "preserve_paths": "AntCube.framework/*",
+  "requires_arc": true,
+  "dependencies": {
+    "antquickjs": [],
+    "APLog": [],
+    "AUToken": []
+  }
+}

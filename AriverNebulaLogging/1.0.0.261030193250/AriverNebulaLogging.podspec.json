@@ -1,0 +1,37 @@
+{
+  "name": "AriverNebulaLogging",
+  "version": "1.0.0.261030193250",
+  "summary": "AriverNebulaLogging - 支付宝钱包NAriverNebulaLogging类库",
+  "homepage": "https://www.mpaas.com/",
+  "license": "MIT",
+  "authors": "mPaaS",
+  "platforms": {
+    "ios": "5.0"
+  },
+  "source": {
+    "http": "https://mpaas-ios.oss-cn-hangzhou.aliyuncs.com/mPaaS-SDK-Public/AriverNebulaLogging/1_0_0_261030193250.tar.gz"
+  },
+  "vendored_frameworks": "AriverNebulaLogging.framework",
+  "preserve_paths": "AriverNebulaLogging.framework/*",
+  "requires_arc": true,
+  "dependencies": {
+    "APMobileNetwork": [],
+    "APMobileFramework": [],
+    "AriverNebula": [],
+    "AriverNebulaSDK": [],
+    "AriverNebulaPoseidon": [],
+    "AriverNebulaConfig": [],
+    "APRemoteLogging": [],
+    "AutoTracker": [],
+    "AriverRuntime": [],
+    "AriverKernel": [],
+    "AriverApp": [],
+    "AriverResource": [],
+    "AriverLogger": [],
+    "FullLinkTracker": [],
+    "mPaas": []
+  },
+  "xcconfig": {
+    "FRAMEWORK_SEARCH_PATHS": "$(PODS_ROOT)/AriverNebulaLogging"
+  }
+}

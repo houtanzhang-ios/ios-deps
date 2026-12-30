@@ -1,0 +1,17 @@
+{
+  "name": "Bifrost",
+  "version": "1.0.261009171151",
+  "summary": "Bifrost - 支付宝钱包Bifrost类库",
+  "homepage": "https://www.mpaas.com/",
+  "license": "MIT",
+  "authors": "mPaaS",
+  "platforms": {
+    "ios": "5.0"
+  },
+  "source": {
+    "http": "https://mpaas-ios.oss-cn-hangzhou.aliyuncs.com/mPaaS-SDK-Public/Bifrost/1_0_261009171151.tar.gz"
+  },
+  "vendored_frameworks": "Bifrost.framework",
+  "preserve_paths": "Bifrost.framework/*",
+  "requires_arc": true
+}

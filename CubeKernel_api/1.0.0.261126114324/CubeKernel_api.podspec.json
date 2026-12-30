@@ -1,0 +1,31 @@
+{
+  "name": "CubeKernel_api",
+  "version": "1.0.0.261126114324",
+  "summary": "CubeKernel_api - 支付宝钱包CubeKernel_api类库",
+  "homepage": "https://www.mpaas.com/",
+  "license": "MIT",
+  "authors": "mPaaS",
+  "platforms": {
+    "ios": "5.0"
+  },
+  "source": {
+    "http": "https://mpaas-ios.oss-cn-hangzhou.aliyuncs.com/mPaaS-SDK-Public/CubeKernel_api/1_0_0_261126114324.tar.gz"
+  },
+  "vendored_frameworks": [
+    "CubeKernel_api.framework",
+    "CubeInnerAPI.framework"
+  ],
+  "resources": "*.framework/*.bundle",
+  "preserve_paths": [
+    "CubeKernel_api.framework",
+    "CubeInnerAPI.framework"
+  ],
+  "requires_arc": true,
+  "xcconfig": {
+    "FRAMEWORK_SEARCH_PATHS": "$(PODS_ROOT)/CubeKernel_api"
+  },
+  "dependencies": {
+    "ComponentService": [],
+    "CubeInnerAPI": []
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "name": "AriverApi",
+  "version": "10.1.92.261203143136",
+  "summary": "AriverApi - 支付宝钱包AriverApi类库",
+  "description": "* Detail about this framework.",
+  "homepage": "https://www.mpaas.com/",
+  "license": "MIT",
+  "authors": "mPaaS",
+  "platforms": {
+    "ios": "8.0"
+  },
+  "source": {
+    "http": "https://mpaas-ios.oss-cn-hangzhou.aliyuncs.com/mPaaS-SDK-Public/AriverApi/10_1_92_261203143136.tar.gz"
+  },
+  "prefix_header_file": "SupportingFiles/AriverApi-Prefix.pch",
+  "exclude_files": "Classes/Exclude",
+  "preserve_paths": "AriverApi.xcframework/**/*",
+  "header_dir": "AriverApi",
+  "dependencies": {
+    "APMobileFramework": [],
+    "AriverKernel": [],
+    "AriverResource": [],
+    "AriverApp": [],
+    "AriverConfig": [],
+    "AriverRuntime": []
+  },
+  "vendored_frameworks": "AriverApi.xcframework",
+  "requires_arc": true,
+  "xcconfig": {
+    "FRAMEWORK_SEARCH_PATHS": "$(PODS_ROOT)/AriverApi"
+  },
+  "frameworks": "Photos"
+}

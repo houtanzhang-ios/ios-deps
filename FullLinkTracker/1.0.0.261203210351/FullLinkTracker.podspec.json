@@ -1,0 +1,35 @@
+{
+  "name": "FullLinkTracker",
+  "version": "1.0.0.261203210351",
+  "summary": "FullLinkTracker - 支付宝钱包FullLinkTracker类库",
+  "description": "* Detail about this framework.",
+  "homepage": "https://www.mpaas.com/",
+  "license": "MIT",
+  "authors": "mPaaS",
+  "platforms": {
+    "ios": "5.0"
+  },
+  "source": {
+    "http": "https://mpaas-ios.oss-cn-hangzhou.aliyuncs.com/mPaaS-SDK-Public/FullLinkTracker/1_0_0_261203210351.tar.gz"
+  },
+  "preserve_paths": "FullLinkTracker.xcframework/**/*",
+  "dependencies": {
+    "APMobileFramework": [],
+    "APLog": [],
+    "APRemoteLogging": [],
+    "APConfig": [],
+    "MPDataCenter": [],
+    "mPaas": [],
+    "APMobileNetwork": [],
+    "AutoTracker": [],
+    "AriverNebulaSDK": [],
+    "AriverApp": [],
+    "AriverNebulaPoseidon": [],
+    "SPMTracker": []
+  },
+  "vendored_frameworks": "FullLinkTracker.xcframework",
+  "requires_arc": true,
+  "xcconfig": {
+    "FRAMEWORK_SEARCH_PATHS": "$(PODS_ROOT)/FullLinkTracker"
+  }
+}

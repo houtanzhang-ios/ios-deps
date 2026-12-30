@@ -1,0 +1,46 @@
+{
+  "name": "NebulaBiz",
+  "version": "1.0.0.261228141838",
+  "summary": "NebulaBiz - 支付宝钱包NebulaBiz类库",
+  "homepage": "https://www.mpaas.com/",
+  "license": "MIT",
+  "authors": "mPaaS",
+  "platforms": {
+    "ios": "15.0"
+  },
+  "source": {
+    "http": "https://mpaas-ios.oss-cn-hangzhou.aliyuncs.com/mPaaS-SDK-Public/NebulaBiz/1_0_0_261228141838.tar.gz"
+  },
+  "vendored_frameworks": "NebulaBiz.framework",
+  "resources": "NebulaBiz.framework/*.bundle",
+  "frameworks": [
+    "AudioToolBox",
+    "AVFoundation"
+  ],
+  "preserve_paths": "NebulaBiz.framework/*",
+  "requires_arc": true,
+  "xcconfig": {
+    "FRAMEWORK_SEARCH_PATHS": "$(PODS_ROOT)/NebulaBiz"
+  },
+  "dependencies": {
+    "APMobileFramework": [],
+    "APCommonUI": [],
+    "Nebula": [],
+    "NebulaKernel": [],
+    "APMultimedia": [],
+    "NebulaAppBiz": [],
+    "AntUI": [],
+    "NebulaLogging": [],
+    "NebulaTinyapp": [],
+    "NebulaConfig": [],
+    "MPDataCenter": [],
+    "TinyAppCommon": [],
+    "NebulaNetwork": [],
+    "NebulaSecurity": [],
+    "mPaas": [],
+    "APOpenSSL": [],
+    "APMVideo": [],
+    "AUToken": [],
+    "NebulaSDK": []
+  }
+}

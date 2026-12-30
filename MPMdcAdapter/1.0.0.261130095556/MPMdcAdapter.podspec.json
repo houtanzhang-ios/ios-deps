@@ -1,0 +1,24 @@
+{
+  "name": "MPMdcAdapter",
+  "version": "1.0.0.261130095556",
+  "summary": "MPMdcAdapter - 支付宝钱包MPMdcAdapter类库",
+  "homepage": "https://www.mpaas.com/",
+  "license": "MIT",
+  "authors": "mPaaS",
+  "platforms": {
+    "ios": "5.0"
+  },
+  "source": {
+    "http": "https://mpaas-ios.oss-cn-hangzhou.aliyuncs.com/mPaaS-SDK-Public/MPMdcAdapter/1_0_0_261130095556.tar.gz"
+  },
+  "vendored_frameworks": "MPMdcAdapter.framework",
+  "resources": "MPMdcAdapter.framework/*.bundle",
+  "preserve_paths": "MPMdcAdapter.framework/*",
+  "requires_arc": true,
+  "xcconfig": {
+    "FRAMEWORK_SEARCH_PATHS": "$(PODS_ROOT)/MPMdcAdapter"
+  },
+  "dependencies": {
+    "MPMDC": []
+  }
+}

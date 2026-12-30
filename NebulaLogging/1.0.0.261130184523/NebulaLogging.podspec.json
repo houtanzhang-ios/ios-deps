@@ -1,0 +1,26 @@
+{
+  "name": "NebulaLogging",
+  "version": "1.0.0.261130184523",
+  "summary": "NebulaLogging - 支付宝钱包NebulaLogging类库",
+  "homepage": "https://www.mpaas.com/",
+  "license": "MIT",
+  "authors": "mPaaS",
+  "platforms": {
+    "ios": "15.0"
+  },
+  "source": {
+    "http": "https://mpaas-ios.oss-cn-hangzhou.aliyuncs.com/mPaaS-SDK-Public/NebulaLogging/1_0_0_261130184523.tar.gz"
+  },
+  "vendored_frameworks": "NebulaLogging.framework",
+  "resources": "NebulaLogging.framework/*.bundle",
+  "preserve_paths": "NebulaLogging.framework/*",
+  "requires_arc": true,
+  "xcconfig": {
+    "FRAMEWORK_SEARCH_PATHS": "$(PODS_ROOT)/NebulaLogging"
+  },
+  "dependencies": {
+    "NebulaSDK": [],
+    "AutoTracker": [],
+    "NebulaConfig": []
+  }
+}

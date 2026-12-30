@@ -1,0 +1,25 @@
+{
+  "name": "FalconLooks",
+  "version": "1.0.0.261130193007",
+  "summary": "FalconLooks - 支付宝钱包FalconLooks类库",
+  "homepage": "https://www.mpaas.com/",
+  "license": "MIT",
+  "authors": "mPaaS",
+  "platforms": {
+    "ios": "5.0"
+  },
+  "source": {
+    "http": "https://mpaas-ios.oss-cn-hangzhou.aliyuncs.com/mPaaS-SDK-Public/FalconLooks/1_0_0_261130193007.tar.gz"
+  },
+  "vendored_frameworks": "FalconLooks.framework",
+  "resources": "FalconLooks.framework/*.bundle",
+  "preserve_paths": "FalconLooks.framework/*",
+  "requires_arc": true,
+  "xcconfig": {
+    "FRAMEWORK_SEARCH_PATHS": "$(PODS_ROOT)/FalconLooks"
+  },
+  "dependencies": {
+    "APScripts": [],
+    "APMUtils": []
+  }
+}

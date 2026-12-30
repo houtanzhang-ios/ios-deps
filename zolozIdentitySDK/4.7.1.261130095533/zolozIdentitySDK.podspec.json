@@ -1,0 +1,44 @@
+{
+  "name": "zolozIdentitySDK",
+  "version": "4.7.1.261130095533",
+  "summary": "zolozIdentitySDK - 支付宝钱包zolozIdentitySDK类库",
+  "homepage": "https://www.mpaas.com/",
+  "license": "MIT",
+  "authors": "mPaaS",
+  "platforms": {
+    "ios": "9.0"
+  },
+  "source": {
+    "http": "https://mpaas-ios.oss-cn-hangzhou.aliyuncs.com/mPaaS-SDK-Public/zolozIdentitySDK/4_7_1_261130095533.tar.gz"
+  },
+  "vendored_frameworks": "zolozIdentitySDK.framework",
+  "libraries": [
+    "c++",
+    "z"
+  ],
+  "resources": "zolozIdentitySDK.framework/*.bundle",
+  "frameworks": [
+    "AVFoundation",
+    "CoreTelephony",
+    "CoreMotion",
+    "CoreLocation",
+    "SystemConfiguration",
+    "Accelerate",
+    "CoreMedia",
+    "CoreServices",
+    "CoreGraphics",
+    "QuartzCore",
+    "CoreVideo",
+    "CoreImage",
+    "UIKit"
+  ],
+  "preserve_paths": "zolozIdentitySDK.framework/*",
+  "requires_arc": true,
+  "xcconfig": {
+    "FRAMEWORK_SEARCH_PATHS": "$(PODS_ROOT)/zolozIdentitySDK"
+  },
+  "dependencies": {
+    "ZetaToygerServiceAlgo": [],
+    "mPaas": []
+  }
+}

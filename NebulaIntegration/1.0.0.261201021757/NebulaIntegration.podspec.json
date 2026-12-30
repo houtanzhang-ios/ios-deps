@@ -1,0 +1,42 @@
+{
+  "name": "NebulaIntegration",
+  "version": "1.0.0.261201021757",
+  "summary": "NebulaIntegration - 支付宝钱包NebulaIntegration类库",
+  "homepage": "https://www.mpaas.com/",
+  "license": "MIT",
+  "authors": "mPaaS",
+  "platforms": {
+    "ios": "5.0"
+  },
+  "source": {
+    "http": "https://mpaas-ios.oss-cn-hangzhou.aliyuncs.com/mPaaS-SDK-Public/NebulaIntegration/1_0_0_261201021757.tar.gz"
+  },
+  "vendored_frameworks": "NebulaIntegration.framework",
+  "preserve_paths": "NebulaIntegration.framework/*",
+  "requires_arc": true,
+  "xcconfig": {
+    "FRAMEWORK_SEARCH_PATHS": "$(PODS_ROOT)/NebulaIntegration"
+  },
+  "dependencies": {
+    "APMobileNetwork": [],
+    "APMobileFramework": [],
+    "AriverNebula": [],
+    "NebulaApp": [],
+    "AriverNebulaSDK": [],
+    "AriverNebulaConfig": [],
+    "AriverNebulaLogging": [],
+    "NebulaPlugins": [],
+    "AriverNebulaTinyapp": [],
+    "AriverNebulaPoseidon": [],
+    "NebulaEngine": [],
+    "AriverKernel": [],
+    "AriverResource": [],
+    "AriverRuntime": [],
+    "NebulaResource": [],
+    "AriverNebulaAppBiz": [],
+    "AriverTinyappService": [],
+    "mPaas": [],
+    "NBInside": [],
+    "FullLinkTracker": []
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "name": "BeeLocationPicker",
+  "version": "1.0.0.261130095630",
+  "summary": "BeeLocationPicker - 支付宝BeeLocationPicker类库",
+  "homepage": "https://www.mpaas.com/",
+  "license": "MIT",
+  "authors": "mPaaS",
+  "platforms": {
+    "ios": "7.0"
+  },
+  "source": {
+    "http": "https://mpaas-ios.oss-cn-hangzhou.aliyuncs.com/mPaaS-SDK-Public/BeeLocationPicker/1_0_0_261130095630.tar.gz"
+  },
+  "vendored_frameworks": "BeeLocationPicker.framework",
+  "resources": "BeeLocationPicker.framework/*.bundle",
+  "preserve_paths": "BeeLocationPicker.framework/*",
+  "requires_arc": true,
+  "xcconfig": {
+    "FRAMEWORK_SEARCH_PATHS": "$(PODS_ROOT)/BeeLocationPicker"
+  },
+  "dependencies": {
+    "APMobileNetwork": [],
+    "APMobileFramework": [],
+    "APMap": [],
+    "APMobileLBS": [],
+    "AntUI": [],
+    "APLog": [],
+    "APRemoteLogging": [],
+    "APCommonUI": [],
+    "MBProgressHUD": [],
+    "APConfig": [],
+    "mPaaSHeader": []
+  }
+}

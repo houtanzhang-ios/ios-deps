@@ -1,0 +1,18 @@
+{
+  "name": "APPSecuritySDKCore",
+  "version": "1.0.0.260918183256",
+  "summary": "APPSecuritySDKCore - 支付宝钱包APPSecuritySDKCore类库",
+  "homepage": "https://www.mpaas.com/",
+  "license": "MIT",
+  "authors": "mPaaS",
+  "platforms": {
+    "ios": "5.0"
+  },
+  "source": {
+    "http": "https://mpaas-ios.oss-cn-hangzhou.aliyuncs.com/mPaaS-SDK-Public/APPSecuritySDKCore/1_0_0_260918183256.tar.gz"
+  },
+  "vendored_frameworks": "APPSecuritySDK.framework",
+  "resources": "APPSecuritySDK.framework/*.bundle",
+  "preserve_paths": "APPSecuritySDK.framework/*",
+  "requires_arc": true
+}

@@ -1,0 +1,57 @@
+{
+  "name": "AntVerify",
+  "version": "1.0.0.261119145802",
+  "summary": "AntVerify - 支付宝钱包AntVerify类库",
+  "homepage": "https://www.mpaas.com/",
+  "license": "MIT",
+  "authors": "mPaaS",
+  "platforms": {
+    "ios": "10.0"
+  },
+  "source": {
+    "http": "https://mpaas-ios.oss-cn-hangzhou.aliyuncs.com/mPaaS-SDK-Public/AntVerify/1_0_0_261119145802.tar.gz"
+  },
+  "libraries": [
+    "c++",
+    "c++.1",
+    "c++abi"
+  ],
+  "frameworks": [
+    "WebKit",
+    "Accelerate",
+    "AssetsLibrary",
+    "CoreMotion",
+    "CoreLocation",
+    "AVFoundation",
+    "SystemConfiguration",
+    "UIKit"
+  ],
+  "requires_arc": true,
+  "dependencies": {
+    "AlipayVerifySDK": "1.0.0.260821193024",
+    "APPSecuritySDK": "1.0.0.241223142540",
+    "BioAuthAPI": "1.0.0.210506154224",
+    "MPRemoteLogging": "1.3.1.250908173324",
+    "ZolozIdentityManager": "1.0.0.260821170325",
+    "ZolozOpenPlatformBuild": "1.3.1.260810160835",
+    "ZolozSensorServices": "1.3.1.260525135913",
+    "ZolozUtility": "1.0.0.260401162904",
+    "BioAuthEngine": "1.3.1.260810160835",
+    "APBToygerFacade": "1.2.10.260810160835",
+    "ToygerService": "1.3.1.260525135913",
+    "OCRDetectSDKForTech": "1.0.0.220316184537",
+    "AliyunIdentityManager": "1.0.0.260821192825",
+    "ZolozMobileRPC": "1.0.0.220316184537",
+    "MPAPPSecuritySDKAdapter": "1.0.0.260922204249",
+    "MPAPPSecuritySDK": "1.0.0.261119102202",
+    "APMobileNetwork": "1.0.0.260921165844",
+    "APProtocolBuffers": "1.0.0.260821173422",
+    "MPMgsAdapter": "1.0.0.260821172608",
+    "MPUTDIDAdapter": "1.0.0.260821171040",
+    "mPaas": "1.0.0.260922182808",
+    "MPUTDID": "1.0.0.260821170325",
+    "MPSignatureAdapter": "1.0.0.260921161400",
+    "MPaaSCryptoSDK": "1.0.0.260922105028",
+    "APOpenSSL": "1.0.0.260821171133"
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "name": "TBScanSDK",
+  "version": "1.0.0.261210111027",
+  "summary": "TBScanSDK - 支付宝钱包TBScanSDK类库",
+  "homepage": "https://www.mpaas.com/",
+  "license": "MIT",
+  "authors": "mPaaS",
+  "platforms": {
+    "ios": "15.0"
+  },
+  "source": {
+    "http": "https://mpaas-ios.oss-cn-hangzhou.aliyuncs.com/mPaaS-SDK-Public/TBScanSDK/1_0_0_261210111027.tar.gz"
+  },
+  "vendored_frameworks": "TBScanSDK.xcframework",
+  "resources": "TBScanSDK.xcframework/**/*.bundle",
+  "frameworks": [
+    "AVFoundation",
+    "CoreMedia",
+    "AudioToolbox",
+    "AssetsLibrary",
+    "CoreVideo",
+    "QuartzCore",
+    "ImageIO",
+    "UIKit",
+    "CoreGraphics",
+    "CoreMotion",
+    "CoreImage",
+    "Accelerate"
+  ],
+  "preserve_paths": "TBScanSDK.xcframework/**/*",
+  "requires_arc": true,
+  "xcconfig": {
+    "FRAMEWORK_SEARCH_PATHS": "$(PODS_ROOT)/TBScanSDK"
+  },
+  "dependencies": {
+    "TBDecodeSDK": [],
+    "APRemoteLogging": [],
+    "mPaas": []
+  }
+}

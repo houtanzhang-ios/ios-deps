@@ -1,0 +1,27 @@
+{
+  "name": "MPMassAdapter",
+  "version": "1.0.0.261130173646",
+  "summary": "MPMassAdapter - 支付宝钱包MPMassAdapter类库",
+  "homepage": "https://www.mpaas.com/",
+  "license": "MIT",
+  "authors": "mPaaS",
+  "platforms": {
+    "ios": "8.0"
+  },
+  "source": {
+    "http": "https://mpaas-ios.oss-cn-hangzhou.aliyuncs.com/mPaaS-SDK-Public/MPMassAdapter/1_0_0_261130173646.tar.gz"
+  },
+  "vendored_frameworks": "MPMassAdapter.framework",
+  "resources": "MPMassAdapter.framework/*.bundle",
+  "preserve_paths": "MPMassAdapter.framework/*",
+  "requires_arc": true,
+  "xcconfig": {
+    "FRAMEWORK_SEARCH_PATHS": "$(PODS_ROOT)/MPMassAdapter"
+  },
+  "dependencies": {
+    "MASSChannel": [],
+    "MASSProxy": [],
+    "mPaas": [],
+    "MPSignatureAdapter": []
+  }
+}

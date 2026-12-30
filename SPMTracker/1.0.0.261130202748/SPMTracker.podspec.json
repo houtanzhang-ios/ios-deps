@@ -1,0 +1,26 @@
+{
+  "name": "SPMTracker",
+  "version": "1.0.0.261130202748",
+  "summary": "SPMTracker - 支付宝钱包SPMTracker类库",
+  "description": "* SPM埋点解决方案.",
+  "homepage": "https://www.mpaas.com/",
+  "license": "MIT",
+  "authors": "mPaaS",
+  "platforms": {
+    "ios": "7.0"
+  },
+  "source": {
+    "http": "https://mpaas-ios.oss-cn-hangzhou.aliyuncs.com/mPaaS-SDK-Public/SPMTracker/1_0_0_261130202748.tar.gz"
+  },
+  "preserve_paths": "SPMTracker.xcframework/**/*",
+  "dependencies": {
+    "APRemoteLogging": [],
+    "mPaas": [],
+    "AUBase": []
+  },
+  "vendored_frameworks": "SPMTracker.xcframework",
+  "requires_arc": true,
+  "xcconfig": {
+    "FRAMEWORK_SEARCH_PATHS": "$(PODS_ROOT)/SPMTracker"
+  }
+}

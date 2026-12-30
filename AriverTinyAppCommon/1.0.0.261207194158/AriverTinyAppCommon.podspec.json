@@ -1,0 +1,33 @@
+{
+  "name": "AriverTinyAppCommon",
+  "version": "1.0.0.261207194158",
+  "summary": "AriverTinyAppCommon - 支付宝钱包TAriverTinyAppCommon类库",
+  "description": "* Detail about this framework.",
+  "homepage": "https://www.mpaas.com/",
+  "license": "MIT",
+  "authors": "mPaaS",
+  "platforms": {
+    "ios": "5.0"
+  },
+  "source": {
+    "http": "https://mpaas-ios.oss-cn-hangzhou.aliyuncs.com/mPaaS-SDK-Public/AriverTinyAppCommon/1_0_0_261207194158.tar.gz"
+  },
+  "preserve_paths": "AriverTinyAppCommon.xcframework/**/*",
+  "resources": "AriverTinyAppCommon.xcframework/**/*.bundle",
+  "dependencies": {
+    "APMobileNetwork": [],
+    "APMobileFramework": [],
+    "AriverNebula": [],
+    "APMultimedia": [],
+    "AriverNebulaTinyapp": [],
+    "AriverNebulaConfig": [],
+    "APMVideo": [],
+    "AriverNebulaAppManager": [],
+    "mPaas": []
+  },
+  "vendored_frameworks": "AriverTinyAppCommon.xcframework",
+  "requires_arc": true,
+  "xcconfig": {
+    "FRAMEWORK_SEARCH_PATHS": "$(PODS_ROOT)/AriverTinyAppCommon"
+  }
+}

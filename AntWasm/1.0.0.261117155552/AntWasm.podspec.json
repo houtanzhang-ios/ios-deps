@@ -1,0 +1,29 @@
+{
+  "name": "AntWasm",
+  "version": "1.0.0.261117155552",
+  "summary": "AntWasm - 支付宝钱包AntWasm类库",
+  "homepage": "https://www.mpaas.com/",
+  "license": "MIT",
+  "authors": "mPaaS",
+  "platforms": {
+    "ios": "5.0"
+  },
+  "source": {
+    "http": "https://mpaas-ios.oss-cn-hangzhou.aliyuncs.com/mPaaS-SDK-Public/AntWasm/1_0_0_261117155552.tar.gz"
+  },
+  "vendored_frameworks": [
+    "AntWasm.framework",
+    "Wamr.framework"
+  ],
+  "resources": "AntWasm.framework/*.bundle",
+  "preserve_paths": "AntWasm.framework/*",
+  "requires_arc": true,
+  "dependencies": {
+    "APMobileFramework": [],
+    "mPaas": [],
+    "APConfig": []
+  },
+  "xcconfig": {
+    "FRAMEWORK_SEARCH_PATHS": "$(PODS_ROOT)/AntWasm"
+  }
+}

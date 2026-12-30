@@ -1,0 +1,36 @@
+{
+  "name": "NBInside",
+  "version": "1.0.0.261125141307",
+  "summary": "NBInside - 支付宝钱包NBInside类库",
+  "homepage": "https://www.mpaas.com/",
+  "license": "MIT",
+  "authors": "mPaaS",
+  "platforms": {
+    "ios": "5.0"
+  },
+  "source": {
+    "http": "https://mpaas-ios.oss-cn-hangzhou.aliyuncs.com/mPaaS-SDK-Public/NBInside/1_0_0_261125141307.tar.gz"
+  },
+  "vendored_frameworks": "NBInside.framework",
+  "resources": "NBInside.framework/*.bundle",
+  "preserve_paths": "NBInside.framework/*",
+  "requires_arc": true,
+  "xcconfig": {
+    "FRAMEWORK_SEARCH_PATHS": "$(PODS_ROOT)/NBInside"
+  },
+  "dependencies": {
+    "APMobileFramework": [],
+    "APConfig": [],
+    "APLog": [],
+    "mPaas": [],
+    "AriverNebula": [],
+    "AriverNebulaLogging": [],
+    "AriverResource": [],
+    "AriverApp": [],
+    "MPDataCenter": [],
+    "AriverNebulaTinyapp": [],
+    "AntUI": [],
+    "TinyTracker": [],
+    "AriverNebulamPaaSBiz": []
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "name": "bundle2h",
+  "version": "1.0.0.251203172110",
+  "summary": "bundle2h - 支付宝钱包bundle2h类库",
+  "description": "* Detail about this framework.",
+  "homepage": "https://www.mpaas.com/",
+  "license": "MIT",
+  "authors": "mPaaS",
+  "platforms": {
+    "ios": "5.0"
+  },
+  "source": {
+    "http": "https://mpaas-ios.oss-cn-hangzhou.aliyuncs.com/mPaaS-SDK-Public/bundle2h/1_0_0_251203172110.tar.gz"
+  },
+  "preserve_paths": "bundle2h.framework/*",
+  "resources": "bundle2h.framework/*.bundle",
+  "dependencies": {
+    "APMobileFramework": [],
+    "AntCardSDK": [],
+    "xriver_integration": [],
+    "mpaas_antcube_api": [],
+    "bundle2h_integration": []
+  },
+  "requires_arc": true,
+  "xcconfig": {
+    "FRAMEWORK_SEARCH_PATHS": "$(PODS_ROOT)/bundle2h"
+  }
+}

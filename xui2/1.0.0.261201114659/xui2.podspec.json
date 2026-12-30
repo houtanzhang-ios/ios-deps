@@ -1,0 +1,21 @@
+{
+  "name": "xui2",
+  "version": "1.0.0.261201114659",
+  "summary": "mPaaS XUI 2 protocol and conversation SDK.",
+  "homepage": "https://www.mpaas.com/",
+  "authors": "mPaaS",
+  "platforms": {
+    "ios": "13.0"
+  },
+  "vendored_frameworks": "{Products/,}xui2.framework",
+  "frameworks": "Foundation",
+  "dependencies": {
+    "kernel": [
+      "1.0.0.261201114149"
+    ]
+  },
+  "source": {
+    "http": "https://mpaas-ios.oss-cn-hangzhou.aliyuncs.com/mPaaS-SDK-Public/xui2/1_0_0_261201114659.tar.gz"
+  },
+  "license": "MIT"
+}

@@ -1,0 +1,51 @@
+{
+  "name": "APMultimedia",
+  "version": "1.0.0.261130184419",
+  "summary": "APMultimedia - 支付宝APMultimedia类库",
+  "description": "* 多媒体组件，包括图片、音频、视频及其上下载通道",
+  "homepage": "https://www.mpaas.com/",
+  "license": "MIT",
+  "authors": "mPaaS",
+  "platforms": {
+    "ios": "5.1.1"
+  },
+  "source": {
+    "http": "https://mpaas-ios.oss-cn-hangzhou.aliyuncs.com/mPaaS-SDK-Public/APMultimedia/1_0_0_261130184419.tar.gz"
+  },
+  "preserve_paths": "APMultimedia.xcframework/**/*",
+  "resources": "APMultimedia.xcframework/**/*.bundle",
+  "frameworks": [
+    "VideoToolbox",
+    "CoreAudio",
+    "Photos",
+    "CoreServices",
+    "CoreMedia",
+    "AudioToolbox",
+    "AVFoundation"
+  ],
+  "dependencies": {
+    "APMobileNetwork": [],
+    "APMobileFramework": [],
+    "MASSProxy": [],
+    "APLog": [],
+    "APMUtils": [],
+    "APMTaskManager": [],
+    "APMImageProcessing": [],
+    "APMCache": [],
+    "APMCDNImage": [],
+    "APMHevc": [],
+    "APMCommon": [],
+    "APMMediaCache": [],
+    "APMFileTransfer": [],
+    "APMVoiceManager": [],
+    "APMPlayer": [],
+    "APMFile": [],
+    "mPaaSHeader": [],
+    "mPaas": []
+  },
+  "vendored_frameworks": "APMultimedia.xcframework",
+  "requires_arc": true,
+  "xcconfig": {
+    "FRAMEWORK_SEARCH_PATHS": "\"$(PODS_ROOT)/APMultimedia\""
+  }
+}

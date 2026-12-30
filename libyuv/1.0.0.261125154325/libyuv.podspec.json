@@ -1,0 +1,22 @@
+{
+  "name": "libyuv",
+  "version": "1.0.0.261125154325",
+  "summary": "libyuv - 支付宝钱包libyuv类库",
+  "description": "* Detail about this framework.",
+  "homepage": "https://www.mpaas.com/",
+  "license": "MIT",
+  "authors": "mPaaS",
+  "platforms": {
+    "ios": "5.0"
+  },
+  "source": {
+    "http": "https://mpaas-ios.oss-cn-hangzhou.aliyuncs.com/mPaaS-SDK-Public/libyuv/1_0_0_261125154325.tar.gz"
+  },
+  "preserve_paths": "libyuv.xcframework/**/*",
+  "resources": "libyuv.xcframework/**/*.bundle",
+  "vendored_frameworks": "libyuv.xcframework",
+  "requires_arc": true,
+  "xcconfig": {
+    "FRAMEWORK_SEARCH_PATHS": "$(PODS_ROOT)/libyuv"
+  }
+}

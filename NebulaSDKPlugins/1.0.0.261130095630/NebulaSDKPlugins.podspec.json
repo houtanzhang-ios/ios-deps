@@ -1,0 +1,39 @@
+{
+  "name": "NebulaSDKPlugins",
+  "version": "1.0.0.261130095630",
+  "summary": "NebulaSDKPlugins - 支付宝钱包NebulaSDKPlugins类库",
+  "homepage": "https://www.mpaas.com/",
+  "license": "MIT",
+  "authors": "mPaaS",
+  "platforms": {
+    "ios": "15.0"
+  },
+  "source": {
+    "http": "https://mpaas-ios.oss-cn-hangzhou.aliyuncs.com/mPaaS-SDK-Public/NebulaSDKPlugins/1_0_0_261130095630.tar.gz"
+  },
+  "vendored_frameworks": "NebulaSDKPlugins.framework",
+  "resources": "NebulaSDKPlugins.framework/*.bundle",
+  "preserve_paths": "NebulaSDKPlugins.framework/*",
+  "requires_arc": true,
+  "xcconfig": {
+    "FRAMEWORK_SEARCH_PATHS": "$(PODS_ROOT)/NebulaSDKPlugins"
+  },
+  "dependencies": {
+    "NebulaSDK": [],
+    "NebulaPoseidon": [],
+    "APMobileNetwork": [],
+    "MPDataCenter": [],
+    "APCommonUI": [],
+    "APMobileFramework": [],
+    "mPaas": [],
+    "APMultimedia": [],
+    "NebulaHeader": [],
+    "TinyAppCommon": [],
+    "NebulaTinyAppDebug": [],
+    "NebulaSecurity": [],
+    "NebulaNetwork": [],
+    "NebulaBiz": [],
+    "MPNebulaAdapter": [],
+    "APMVideo": []
+  }
+}

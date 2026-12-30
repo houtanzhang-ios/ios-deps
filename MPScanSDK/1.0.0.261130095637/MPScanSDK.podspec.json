@@ -1,0 +1,27 @@
+{
+  "name": "MPScanSDK",
+  "version": "1.0.0.261130095637",
+  "summary": "MPScanSDK - 支付宝钱包MPScanSDK类库",
+  "description": "* Detail about this framework.",
+  "homepage": "https://www.mpaas.com/",
+  "license": "MIT",
+  "authors": "mPaaS",
+  "platforms": {
+    "ios": "5.0"
+  },
+  "source": {
+    "http": "https://mpaas-ios.oss-cn-hangzhou.aliyuncs.com/mPaaS-SDK-Public/MPScanSDK/1_0_0_261130095637.tar.gz"
+  },
+  "preserve_paths": "MPScanSDK.xcframework/**/*",
+  "resources": "MPScanSDK.xcframework/**/*.bundle",
+  "dependencies": {
+    "TBScanSDK": [],
+    "mPaas": [],
+    "APRemoteLogging": []
+  },
+  "vendored_frameworks": "MPScanSDK.xcframework",
+  "requires_arc": true,
+  "xcconfig": {
+    "FRAMEWORK_SEARCH_PATHS": "$(PODS_ROOT)/MPScanSDK"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "name": "ZolozUtility",
+  "version": "1.0.0.261016151319",
+  "summary": "ZolozUtility - Zoloz基础类库",
+  "homepage": "https://www.mpaas.com/",
+  "license": "MIT",
+  "authors": "mPaaS",
+  "platforms": {
+    "ios": "8.0"
+  },
+  "source": {
+    "http": "https://mpaas-ios.oss-cn-hangzhou.aliyuncs.com/mPaaS-SDK-Public/ZolozUtility/1_0_0_261016151319.tar.gz"
+  },
+  "vendored_frameworks": "ZolozUtility.framework",
+  "resources": "ZolozUtility.framework/*.bundle",
+  "preserve_paths": "ZolozUtility.framework/*",
+  "requires_arc": true,
+  "dependencies": {
+    "mPaas": []
+  }
+}

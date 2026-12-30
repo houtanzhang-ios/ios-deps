@@ -1,0 +1,28 @@
+{
+  "name": "mediaflow_core",
+  "version": "1.0.260205173235",
+  "summary": "mediaflow_core - 支付宝钱包mediaflow_core类库",
+  "description": "* Detail about this framework.",
+  "homepage": "https://www.mpaas.com/",
+  "license": "MIT",
+  "authors": "mPaaS",
+  "platforms": {
+    "ios": "5.0"
+  },
+  "source": {
+    "http": "https://mpaas-ios.oss-cn-hangzhou.aliyuncs.com/mPaaS-SDK-Public/mediaflow_core/1_0_260205173235.tar.gz"
+  },
+  "preserve_paths": "mediaflow_core.framework/*",
+  "resources": "mediaflow_core.framework/*.bundle",
+  "dependencies": {
+    "MediaFlowAlgorithmIOS": [],
+    "Bifrost": [],
+    "FFMpeg": [],
+    "APConfig": []
+  },
+  "vendored_frameworks": "mediaflow_core.framework",
+  "requires_arc": true,
+  "xcconfig": {
+    "FRAMEWORK_SEARCH_PATHS": "$(PODS_ROOT)/mediaflow_core"
+  }
+}

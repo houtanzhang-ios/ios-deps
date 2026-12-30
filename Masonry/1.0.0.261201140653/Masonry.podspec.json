@@ -1,0 +1,18 @@
+{
+  "name": "Masonry",
+  "version": "1.0.0.261201140653",
+  "summary": "Masonry - 支付宝钱包Masonry类库",
+  "description": "* Detail about this framework.",
+  "homepage": "https://www.mpaas.com/",
+  "license": "MIT",
+  "authors": "mPaaS",
+  "platforms": {
+    "ios": "15.0"
+  },
+  "source": {
+    "http": "https://mpaas-ios.oss-cn-hangzhou.aliyuncs.com/mPaaS-SDK-Public/Masonry/1_0_0_261201140653.tar.gz"
+  },
+  "vendored_frameworks": "Masonry.xcframework",
+  "preserve_paths": "Masonry.xcframework/**/*",
+  "requires_arc": true
+}

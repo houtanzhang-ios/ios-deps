@@ -1,0 +1,262 @@
+{
+  "name": "Ariver",
+  "version": "1.0.0.261008190837",
+  "summary": "Ariver SDK",
+  "description": "Ariver SDK",
+  "requires_arc": true,
+  "homepage": "https://www.mpaas.com/",
+  "authors": "mPaaS",
+  "license": "MIT",
+  "platforms": {
+    "ios": "8.0"
+  },
+  "source": {
+    "git": "git@gitlab.alipay-inc.com:Ariver/ios-ariver.git",
+    "branch": "dev",
+    "http": "https://mpaas-ios.oss-cn-hangzhou.aliyuncs.com/mPaaS-SDK-Public/XRiverKit/1_0_0_261008190837.tar.gz"
+  },
+  "subspecs": [
+    {
+      "name": "AriverKernel",
+      "header_dir": "AriverKernel",
+      "source_files": "AriverKernel/Sources/**/*.{h,m,mm,c,cpp,pch}",
+      "prefix_header_file": "AriverKernel/SupportingFiles/AriverKernel-Prefix.pch",
+      "resources": [
+        "AriverKernel/Resources/AriverKernel.bundle"
+      ]
+    },
+    {
+      "name": "AriverResource",
+      "header_dir": "AriverResource",
+      "source_files": "AriverResource/Sources/**/*.{h,m,mm,c,cpp,pch}",
+      "resources": [
+        "AriverResource/Resources/AriverResource.bundle"
+      ],
+      "prefix_header_file": "AriverResource/SupportingFiles/AriverResource-Prefix.pch",
+      "dependencies": {
+        "Ariver/AriverKernel": []
+      }
+    },
+    {
+      "name": "AriverApp",
+      "header_dir": "AriverApp",
+      "source_files": "AriverApp/Sources/**/*.{h,m,mm,c,cpp,pch}",
+      "prefix_header_file": "AriverApp/SupportingFiles/AriverApp-Prefix.pch",
+      "frameworks": [
+        "JavaScriptCore"
+      ],
+      "dependencies": {
+        "Ariver/AriverResource": []
+      }
+    },
+    {
+      "name": "AriverRuntime",
+      "header_dir": "AriverRuntime",
+      "source_files": "AriverRuntime/Sources/**/*.{h,m,mm,c,cpp,pch}",
+      "resources": [
+        "AriverRuntime/Resources/AriverRuntime.bundle"
+      ],
+      "prefix_header_file": "AriverRuntime/SupportingFiles/AriverRuntime-Prefix.pch",
+      "dependencies": {
+        "Ariver/AriverApp": []
+      }
+    },
+    {
+      "name": "AriverApi",
+      "header_dir": "AriverApi",
+      "source_files": "AriverApi/Sources/**/*.{h,m,mm,c,cpp,pch}",
+      "prefix_header_file": "AriverApi/SupportingFiles/AriverApi-Prefix.pch",
+      "dependencies": {
+        "Ariver/AriverApp": [],
+        "Ariver/AriverConfig": []
+      }
+    },
+    {
+      "name": "AriverSecurity",
+      "header_dir": "AriverSecurity",
+      "source_files": "AriverSecurity/Sources/**/*.{h,m,mm,c,cpp,pch}",
+      "prefix_header_file": "AriverSecurity/SupportingFiles/AriverSecurity-Prefix.pch",
+      "dependencies": {
+        "Ariver/AriverKernel": [],
+        "Ariver/AriverApp": [],
+        "Ariver/AriverResource": []
+      }
+    },
+    {
+      "name": "AriverLogger",
+      "header_dir": "AriverLogger",
+      "source_files": "AriverLogger/Sources/**/*.{h,m,mm,c,cpp,pch}",
+      "prefix_header_file": "AriverLogger/SupportingFiles/AriverLogger-Prefix.pch",
+      "dependencies": {
+        "Ariver/AriverKernel": [],
+        "Ariver/AriverApp": []
+      }
+    },
+    {
+      "name": "AriverConfig",
+      "header_dir": "AriverConfig",
+      "source_files": "AriverConfig/Sources/**/*.{h,m,mm,c,cpp,pch}",
+      "prefix_header_file": "AriverConfig/SupportingFiles/AriverConfig-Prefix.pch",
+      "dependencies": {
+        "Ariver/AriverKernel": []
+      }
+    },
+    {
+      "name": "AriverDeviceCore",
+      "header_dir": "AriverDeviceCore",
+      "source_files": "AriverDeviceCore/Sources/**/*.{h,m,mm,c,cpp,pch}",
+      "prefix_header_file": "AriverDeviceCore/SupportingFiles/AriverDeviceCore-Prefix.pch"
+    },
+    {
+      "name": "AriverDevice",
+      "header_dir": "AriverDevice",
+      "source_files": "AriverDevice/Sources/**/*.{h,m,mm,c,cpp,pch}",
+      "prefix_header_file": "AriverDevice/SupportingFiles/AriverDevice-Prefix.pch",
+      "dependencies": {
+        "Ariver/AriverKernel": [],
+        "Ariver/AriverApp": [],
+        "Ariver/AriverDeviceCore": []
+      }
+    },
+    {
+      "name": "AriverWifi",
+      "header_dir": "AriverWifi",
+      "source_files": "AriverWifi/Sources/**/*.{h,m,mm,c,cpp,pch}",
+      "prefix_header_file": "AriverWifi/SupportingFiles/AriverWifi-Prefix.pch",
+      "frameworks": [
+        "NetworkExtension"
+      ],
+      "dependencies": {
+        "Ariver/AriverKernel": [],
+        "Ariver/AriverApp": []
+      }
+    },
+    {
+      "name": "AriverBLE",
+      "header_dir": "AriverBLE",
+      "source_files": "AriverBLE/Sources/**/*.{h,m,mm,c,cpp,pch}",
+      "prefix_header_file": "AriverBLE/SupportingFiles/AriverBLE-Prefix.pch",
+      "frameworks": [
+        "CoreBluetooth"
+      ],
+      "dependencies": {
+        "Ariver/AriverKernel": [],
+        "Ariver/AriverApp": [],
+        "Ariver/AriverDeviceCore": []
+      }
+    },
+    {
+      "name": "AriverAuth",
+      "header_dir": "AriverAuth",
+      "source_files": "AriverAuth/Sources/**/*.{h,m,mm,c,cpp,pch}",
+      "prefix_header_file": "AriverAuth/SupportingFiles/AriverAuth-Prefix.pch",
+      "dependencies": {
+        "Ariver/AriverApp": [],
+        "Ariver/AriverConfig": [],
+        "SecurityGuardSDK": []
+      }
+    },
+    {
+      "name": "AriverRpc",
+      "header_dir": "AriverRpc",
+      "source_files": "AriverRpc/Sources/**/*.{h,m,mm,c,cpp,pch}",
+      "prefix_header_file": "AriverRpc/SupportingFiles/AriverRpc-Prefix.pch",
+      "dependencies": {
+        "Ariver/AriverAuth": [],
+        "APNetworkSDK": [
+          ">=1.0.1.2019060317"
+        ],
+        "AMNet": [
+          ">=1.0.0.20190516"
+        ],
+        "APProtocolBuffers": []
+      }
+    },
+    {
+      "name": "AriverWebSocket",
+      "header_dir": "AriverWebSocket",
+      "source_files": "AriverWebSocket/Sources/**/*.{h,m,mm,c,cpp,pch}",
+      "prefix_header_file": "AriverWebSocket/SupportingFiles/AriverWebSocket-Prefix.pch",
+      "dependencies": {
+        "Ariver/AriverApp": []
+      }
+    },
+    {
+      "name": "AriverDebug",
+      "header_dir": "AriverDebug",
+      "source_files": "AriverDebug/Sources/**/*.{h,m,mm,c,cpp,pch}",
+      "prefix_header_file": "AriverDebug/SupportingFiles/AriverDebug-Prefix.pch",
+      "dependencies": {
+        "Ariver/AriverWebSocket": []
+      }
+    },
+    {
+      "name": "AriverFileManager",
+      "header_dir": "AriverFileManager",
+      "source_files": "AriverFileManager/Sources/**/*.{h,m,mm,c,cpp,pch}",
+      "resources": [
+        "AriverFileManager/Resources/AriverFileManager.bundle"
+      ],
+      "prefix_header_file": "AriverFileManager/SupportingFiles/AriverFileManager-Prefix.pch",
+      "dependencies": {
+        "Ariver/AriverApp": [],
+        "Ariver/AriverKernel": [],
+        "Ariver/AriverApi": [],
+        "Ariver/AriverResource": []
+      }
+    },
+    {
+      "name": "AriverTraceDebug",
+      "header_dir": "AriverTraceDebug",
+      "source_files": "AriverTraceDebug/Sources/**/*.{h,m,mm,pch}",
+      "resources": [
+        "AriverTraceDebug.framework/*.bundle",
+        "Resources/*.bundle"
+      ],
+      "prefix_header_file": "AriverTraceDebug/SupportingFiles/AriverTraceDebug-Prefix.pch",
+      "dependencies": {
+        "Ariver/AriverKernel": [],
+        "Ariver/AriverApp": [],
+        "Ariver/AriverWebSocket": []
+      }
+    },
+    {
+      "name": "AriverContact",
+      "header_dir": "AriverContact",
+      "source_files": "AriverContact/Sources/**/*.{h,m,mm,pch}",
+      "prefix_header_file": "AriverContact/SupportingFiles/AriverContact-Prefix.pch",
+      "frameworks": [
+        "ContactsUI",
+        "AddressBook"
+      ],
+      "dependencies": {
+        "Ariver/AriverKernel": [],
+        "Ariver/AriverApp": []
+      }
+    },
+    {
+      "name": "AriverMtop",
+      "header_dir": "AriverMtop",
+      "source_files": "AriverMtop/Sources/**/*.{h,m,mm,c,cpp,pch}",
+      "dependencies": {
+        "Ariver/AriverApp": [],
+        "mtopext": []
+      }
+    }
+  ],
+  "default_subspecs": [
+    "AriverKernel",
+    "AriverResource",
+    "AriverApp",
+    "AriverRuntime",
+    "AriverApi",
+    "AriverSecurity",
+    "AriverLogger",
+    "AriverConfig",
+    "AriverDeviceCore",
+    "AriverDevice",
+    "AriverAuth",
+    "AriverFileManager",
+    "AriverDebug"
+  ]
+}

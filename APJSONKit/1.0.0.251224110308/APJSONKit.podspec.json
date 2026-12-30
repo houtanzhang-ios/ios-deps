@@ -1,0 +1,22 @@
+{
+  "name": "APJSONKit",
+  "version": "1.0.0.251224110308",
+  "summary": "APJSONKit - JSON Kit",
+  "description": "* You use the NSJSONSerialization class to convert JSON to Foundation objects and convert Foundation objects to JSON.",
+  "homepage": "https://www.mpaas.com/",
+  "license": "MIT",
+  "authors": "mPaaS",
+  "platforms": {
+    "ios": "5.0"
+  },
+  "source": {
+    "http": "https://mpaas-ios.oss-cn-hangzhou.aliyuncs.com/mPaaS-SDK-Public/APJSONKit/1_0_0_251224110308.tar.gz"
+  },
+  "preserve_paths": "APJSONKit.framework/*",
+  "resources": "Resources/*.bundle",
+  "vendored_frameworks": "APJSONKit.framework",
+  "requires_arc": true,
+  "xcconfig": {
+    "FRAMEWORK_SEARCH_PATHS": "$(PODS_ROOT)/APJSONKit"
+  }
+}

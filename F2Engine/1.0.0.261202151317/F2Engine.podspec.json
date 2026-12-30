@@ -1,0 +1,21 @@
+{
+  "name": "F2Engine",
+  "version": "1.0.0.261202151317",
+  "summary": "F2 Native chart engine",
+  "homepage": "https://www.mpaas.com/",
+  "authors": "mPaaS",
+  "platforms": {
+    "ios": "15.0"
+  },
+  "vendored_frameworks": "**/F2Engine.xcframework",
+  "libraries": "c++",
+  "frameworks": [
+    "UIKit",
+    "CoreGraphics",
+    "CoreText"
+  ],
+  "source": {
+    "http": "https://mpaas-ios.oss-cn-hangzhou.aliyuncs.com/mPaaS-SDK-Public/F2Engine/1_0_0_261202151317.tar.gz"
+  },
+  "license": "MIT"
+}

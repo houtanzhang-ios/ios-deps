@@ -1,0 +1,29 @@
+{
+  "name": "product_xui",
+  "version": "1.0.251210172550",
+  "summary": "product_xui - 支付宝钱包product_xui类库",
+  "description": "* Detail about this framework.",
+  "homepage": "https://www.mpaas.com/",
+  "license": "MIT",
+  "authors": "mPaaS",
+  "platforms": {
+    "ios": "5.0"
+  },
+  "source": {
+    "http": "https://mpaas-ios.oss-cn-hangzhou.aliyuncs.com/mPaaS-SDK-Public/product_xui/1_0_251210172550.tar.gz"
+  },
+  "preserve_paths": "product_xui.framework/*",
+  "resources": "product_xui.framework/*.bundle",
+  "dependencies": {
+    "product_luistorage": [],
+    "product_xui_api": [],
+    "iSMIKit": [],
+    "bundle2h": [],
+    "MobileAiX": []
+  },
+  "vendored_frameworks": "product_xui.framework",
+  "requires_arc": true,
+  "xcconfig": {
+    "FRAMEWORK_SEARCH_PATHS": "$(PODS_ROOT)/product_xui"
+  }
+}

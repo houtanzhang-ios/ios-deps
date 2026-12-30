@@ -1,0 +1,20 @@
+{
+  "name": "DTShareKit",
+  "version": "1.0.0.261201172928",
+  "summary": "DTShareKit - 支付宝钱包DTShareKit类库",
+  "homepage": "https://www.mpaas.com/",
+  "license": "MIT",
+  "authors": "mPaaS",
+  "platforms": {
+    "ios": "15.0"
+  },
+  "source": {
+    "http": "https://mpaas-ios.oss-cn-hangzhou.aliyuncs.com/mPaaS-SDK-Public/DTShareKit/1_0_0_261201172928.tar.gz"
+  },
+  "vendored_frameworks": "DTShareKit.xcframework",
+  "preserve_paths": "DTShareKit.xcframework/*",
+  "requires_arc": true,
+  "xcconfig": {
+    "FRAMEWORK_SEARCH_PATHS": "$(PODS_ROOT)/DTShareKit"
+  }
+}

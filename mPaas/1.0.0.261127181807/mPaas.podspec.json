@@ -1,0 +1,27 @@
+{
+  "name": "mPaas",
+  "version": "1.0.0.261127181807",
+  "summary": "基础库.",
+  "description": "基础库MobileFundation.",
+  "homepage": "https://www.mpaas.com/",
+  "license": "MIT",
+  "authors": "mPaaS",
+  "platforms": {
+    "ios": "5.0"
+  },
+  "source": {
+    "http": "https://mpaas-ios.oss-cn-hangzhou.aliyuncs.com/mPaaS-SDK-Public/mPaas/1_0_0_261127181807.tar.gz"
+  },
+  "vendored_frameworks": "mPaas.xcframework",
+  "libraries": [
+    "z",
+    "c++"
+  ],
+  "resources": "mPaas.xcframework/**/*.bundle",
+  "preserve_paths": "mPaas.xcframework/**/*",
+  "requires_arc": true,
+  "frameworks": "Security",
+  "dependencies": {
+    "APLog": []
+  }
+}

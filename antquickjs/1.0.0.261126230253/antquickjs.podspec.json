@@ -1,0 +1,28 @@
+{
+  "name": "antquickjs",
+  "version": "1.0.0.261126230253",
+  "summary": "antquickjs - 支付宝钱包antquickjs类库",
+  "description": "* Detail about this framework.",
+  "homepage": "https://www.mpaas.com/",
+  "license": "MIT",
+  "authors": "mPaaS",
+  "platforms": {
+    "ios": "5.0"
+  },
+  "source": {
+    "http": "https://mpaas-ios.oss-cn-hangzhou.aliyuncs.com/mPaaS-SDK-Public/antquickjs/1_0_0_261126230253.tar.gz",
+    "type": "tgz",
+    "sha256": "50cf32ab4e49283704973ecc7019af65186d9a9b90ab58320d8701224c3edead"
+  },
+  "preserve_paths": "{Products/,}antquickjs.framework/*",
+  "dependencies": {
+    "APConfig": [],
+    "APLog": [],
+    "APRemoteLogging": []
+  },
+  "vendored_frameworks": "{Products/,}antquickjs.framework",
+  "requires_arc": true,
+  "xcconfig": {
+    "FRAMEWORK_SEARCH_PATHS": "$(PODS_ROOT)/antquickjs"
+  }
+}

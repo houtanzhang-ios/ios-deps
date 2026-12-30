@@ -1,0 +1,28 @@
+{
+  "name": "MarkdownSDK",
+  "version": "1.0.0.261201114713",
+  "summary": "Native Markdown rendering and streaming sessions",
+  "homepage": "https://www.mpaas.com/",
+  "authors": "mPaaS",
+  "platforms": {
+    "ios": "15.0"
+  },
+  "vendored_frameworks": "**/MarkdownSDK.xcframework",
+  "frameworks": [
+    "UIKit",
+    "CoreGraphics",
+    "QuartzCore"
+  ],
+  "dependencies": {
+    "AntMarkdown": [
+      ">= 1.0.0.261130195733"
+    ],
+    "kernel": [
+      "1.0.0.261201114149"
+    ]
+  },
+  "source": {
+    "http": "https://mpaas-ios.oss-cn-hangzhou.aliyuncs.com/mPaaS-SDK-Public/MarkdownSDK/1_0_0_261201114713.tar.gz"
+  },
+  "license": "MIT"
+}

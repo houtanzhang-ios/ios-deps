@@ -1,0 +1,24 @@
+{
+  "name": "APMModelManager",
+  "version": "1.0.0.261130171130",
+  "summary": "APMModelManager - 支付宝钱包APMModelManager类库",
+  "homepage": "https://www.mpaas.com/",
+  "license": "MIT",
+  "authors": "mPaaS",
+  "platforms": {
+    "ios": "8.0"
+  },
+  "source": {
+    "http": "https://mpaas-ios.oss-cn-hangzhou.aliyuncs.com/mPaaS-SDK-Public/APMModelManager/1_0_0_261130171130.tar.gz"
+  },
+  "vendored_frameworks": "APMModelManager.framework",
+  "resources": "APMModelManager.framework/*.bundle",
+  "preserve_paths": "APMModelManager.framework/*",
+  "requires_arc": true,
+  "xcconfig": {
+    "FRAMEWORK_SEARCH_PATHS": "$(PODS_ROOT)/APMModelManager"
+  },
+  "dependencies": {
+    "APMultimedia": []
+  }
+}

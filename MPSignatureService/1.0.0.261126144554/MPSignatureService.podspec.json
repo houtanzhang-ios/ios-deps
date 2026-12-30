@@ -1,0 +1,24 @@
+{
+  "name": "MPSignatureService",
+  "version": "1.0.0.261126144554",
+  "summary": "MPSignatureService - 支付宝钱包MPSignatureService类库",
+  "homepage": "https://www.mpaas.com/",
+  "license": "MIT",
+  "authors": "mPaaS",
+  "platforms": {
+    "ios": "5.0"
+  },
+  "source": {
+    "http": "https://mpaas-ios.oss-cn-hangzhou.aliyuncs.com/mPaaS-SDK-Public/MPSignatureService/1_0_0_261126144554.tar.gz"
+  },
+  "vendored_frameworks": "MPSignatureService.framework",
+  "resources": "MPSignatureService.framework/*.bundle",
+  "preserve_paths": "MPSignatureService.framework/*",
+  "requires_arc": true,
+  "xcconfig": {
+    "FRAMEWORK_SEARCH_PATHS": "$(PODS_ROOT)/MPSignatureService"
+  },
+  "dependencies": {
+    "APOpenSSL": []
+  }
+}

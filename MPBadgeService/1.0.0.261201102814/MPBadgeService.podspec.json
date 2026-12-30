@@ -1,0 +1,24 @@
+{
+  "name": "MPBadgeService",
+  "version": "1.0.0.261201102814",
+  "summary": "MPBadgeService - 支付宝MPBadgeService类库",
+  "homepage": "https://www.mpaas.com/",
+  "license": "MIT",
+  "authors": "mPaaS",
+  "platforms": {
+    "ios": "5.0"
+  },
+  "source": {
+    "http": "https://mpaas-ios.oss-cn-hangzhou.aliyuncs.com/mPaaS-SDK-Public/MPBadgeService/1_0_0_261201102814.tar.gz"
+  },
+  "vendored_frameworks": "MPBadgeService.framework",
+  "resources": "MPBadgeService.framework/*.bundle",
+  "preserve_paths": "MPBadgeService.framework/*",
+  "requires_arc": true,
+  "xcconfig": {
+    "FRAMEWORK_SEARCH_PATHS": "$(PODS_ROOT)/MPBadgeService"
+  },
+  "dependencies": {
+    "MPDataCenter": []
+  }
+}

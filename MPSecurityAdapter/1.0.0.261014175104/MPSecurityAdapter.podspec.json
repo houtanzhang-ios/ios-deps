@@ -1,0 +1,18 @@
+{
+  "name": "MPSecurityAdapter",
+  "version": "1.0.0.261014175104",
+  "summary": "MPSecurityAdapter - 支付宝钱包MPSecurityAdapter类库",
+  "homepage": "https://www.mpaas.com/",
+  "license": "MIT",
+  "authors": "mPaaS",
+  "platforms": {
+    "ios": "5.0"
+  },
+  "source": {
+    "http": "https://mpaas-ios.oss-cn-hangzhou.aliyuncs.com/mPaaS-SDK-Public/MPSecurityAdapter/1_0_0_261014175104.tar.gz"
+  },
+  "vendored_frameworks": "MPSecurityAdapter.framework",
+  "preserve_paths": "MPSecurityAdapter.framework/*",
+  "requires_arc": true,
+  "dependencies": {}
+}

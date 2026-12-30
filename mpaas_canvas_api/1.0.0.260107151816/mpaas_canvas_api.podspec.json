@@ -1,0 +1,21 @@
+{
+  "name": "mpaas_canvas_api",
+  "version": "1.0.0.260107151816",
+  "summary": "mpaas_canvas_api - 支付宝钱包mpaas_canvas_api类库",
+  "homepage": "https://www.mpaas.com/",
+  "license": "MIT",
+  "authors": "mPaaS",
+  "platforms": {
+    "ios": "5.0"
+  },
+  "source": {
+    "http": "https://mpaas-ios.oss-cn-hangzhou.aliyuncs.com/mPaaS-SDK-Public/mpaas_canvas_api/1_0_0_260107151816.tar.gz"
+  },
+  "vendored_frameworks": "mpaas_canvas_api.framework",
+  "resources": "mpaas_canvas_api.framework/*.bundle",
+  "preserve_paths": "mpaas_canvas_api.framework/*",
+  "requires_arc": true,
+  "dependencies": {
+    "ComponentService": []
+  }
+}

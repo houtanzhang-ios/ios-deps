@@ -1,0 +1,28 @@
+{
+  "name": "AriverBLE",
+  "version": "1.0.0.261203143136",
+  "summary": "AriverBLE - 支付宝钱包AriverBLE类库",
+  "homepage": "https://www.mpaas.com/",
+  "license": "MIT",
+  "authors": "mPaaS",
+  "platforms": {
+    "ios": "8.0"
+  },
+  "source": {
+    "http": "https://mpaas-ios.oss-cn-hangzhou.aliyuncs.com/mPaaS-SDK-Public/AriverBLE/1_0_0_261203143136.tar.gz"
+  },
+  "vendored_frameworks": "AriverBLE.framework",
+  "frameworks": "CoreBluetooth",
+  "preserve_paths": "AriverBLE.framework/*",
+  "requires_arc": true,
+  "xcconfig": {
+    "FRAMEWORK_SEARCH_PATHS": "$(PODS_ROOT)/AriverBLE"
+  },
+  "dependencies": {
+    "AriverKernel": [],
+    "AriverApp": [],
+    "AriverConfig": [],
+    "AriverDeviceCore": [],
+    "AriverRuntime": []
+  }
+}

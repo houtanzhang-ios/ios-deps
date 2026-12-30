@@ -1,0 +1,32 @@
+{
+  "name": "BeeCityPicker",
+  "version": "1.0.0.261130095630",
+  "summary": "BeeCityPicker - 支付宝BeeCityPicker类库",
+  "homepage": "https://www.mpaas.com/",
+  "license": "MIT",
+  "authors": "mPaaS",
+  "platforms": {
+    "ios": "7.0"
+  },
+  "source": {
+    "http": "https://mpaas-ios.oss-cn-hangzhou.aliyuncs.com/mPaaS-SDK-Public/BeeCityPicker/1_0_0_261130095630.tar.gz"
+  },
+  "vendored_frameworks": "BeeCityPicker.framework",
+  "resources": "BeeCityPicker.framework/*.bundle",
+  "preserve_paths": "BeeCityPicker.framework/*",
+  "requires_arc": true,
+  "xcconfig": {
+    "FRAMEWORK_SEARCH_PATHS": "$(PODS_ROOT)/BeeCityPicker"
+  },
+  "dependencies": {
+    "APMobileNetwork": [],
+    "APMobileFramework": [],
+    "APRemoteLogging": [],
+    "APMobileLBS": [],
+    "APCommonUI": [],
+    "BeeUtils": [],
+    "SPMTracker": [],
+    "AUToken": [],
+    "mPaaSHeader": []
+  }
+}

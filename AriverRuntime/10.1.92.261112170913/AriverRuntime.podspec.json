@@ -1,0 +1,30 @@
+{
+  "name": "AriverRuntime",
+  "version": "10.1.92.261112170913",
+  "summary": "AriverRuntime - 支付宝钱包AriverRuntime类库",
+  "homepage": "https://www.mpaas.com/",
+  "license": "MIT",
+  "authors": "mPaaS",
+  "platforms": {
+    "ios": "8.0"
+  },
+  "vendored_frameworks": "AriverRuntime.framework",
+  "resources": [
+    "AriverRuntime.framework/*.bundle",
+    "Resources/*.bundle"
+  ],
+  "frameworks": [
+    "WebKit",
+    "JavaScriptCore"
+  ],
+  "preserve_paths": "AriverRuntime.framework/*",
+  "requires_arc": true,
+  "dependencies": {
+    "AriverApp": [],
+    "AriverConfig": [],
+    "AriverLogger": []
+  },
+  "source": {
+    "http": "https://mpaas-ios.oss-cn-hangzhou.aliyuncs.com/mPaaS-SDK-Public/AriverRuntime/10_1_92_261112170913.tar.gz"
+  }
+}

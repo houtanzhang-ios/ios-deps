@@ -1,0 +1,30 @@
+{
+  "name": "AriverExtHub",
+  "version": "1.0.0.260401155313",
+  "summary": "AriverExtHub - 支付宝钱包AriverExtHub类库",
+  "description": "* Detail about this framework.",
+  "homepage": "https://www.mpaas.com/",
+  "license": "MIT",
+  "authors": "mPaaS",
+  "platforms": {
+    "ios": "5.0"
+  },
+  "source": {
+    "http": "https://mpaas-ios.oss-cn-hangzhou.aliyuncs.com/mPaaS-SDK-Public/AriverExtHub/1_0_0_260401155313.tar.gz"
+  },
+  "preserve_paths": "AriverExtHub.framework/*",
+  "resources": "AriverExtHub.framework/*.bundle",
+  "dependencies": {
+    "AriverKernel": [],
+    "AriverApp": [],
+    "AriverRuntime": [],
+    "AriverNebula": [],
+    "AriverSecurity": [],
+    "MASSProxy": []
+  },
+  "vendored_frameworks": "AriverExtHub.framework",
+  "requires_arc": true,
+  "xcconfig": {
+    "FRAMEWORK_SEARCH_PATHS": "$(PODS_ROOT)/AriverExtHub"
+  }
+}

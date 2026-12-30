@@ -1,0 +1,29 @@
+{
+  "name": "AriverNebulamPaaSBiz",
+  "version": "1.0.0.261201190809",
+  "summary": "NebulaSDK - Nebula类库",
+  "homepage": "https://www.mpaas.com/",
+  "license": "MIT",
+  "authors": "mPaaS",
+  "platforms": {
+    "ios": "5.0"
+  },
+  "source": {
+    "http": "https://mpaas-ios.oss-cn-hangzhou.aliyuncs.com/mPaaS-SDK-Public/AriverNebulamPaaSBiz/1_0_0_261201190809.tar.gz"
+  },
+  "vendored_frameworks": "AriverNebulamPaaSBiz.framework",
+  "preserve_paths": "AriverNebulamPaaSBiz.framework/*",
+  "requires_arc": true,
+  "xcconfig": {
+    "FRAMEWORK_SEARCH_PATHS": "$(PODS_ROOT)/AriverNebulamPaaSBiz"
+  },
+  "dependencies": {
+    "AriverNebula": [],
+    "AriverNebulaSDK": [],
+    "AriverNebulaAppManager": [],
+    "NebulaResource": [],
+    "AriverResource": [],
+    "APMobileNetwork": [],
+    "MPMpaaSService": []
+  }
+}

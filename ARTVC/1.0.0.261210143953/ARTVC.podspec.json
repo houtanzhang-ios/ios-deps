@@ -1,0 +1,40 @@
+{
+  "name": "ARTVC",
+  "version": "1.0.0.261210143953",
+  "summary": "ARTVC - 支付宝钱包ARTVC类库",
+  "homepage": "https://www.mpaas.com/",
+  "license": "MIT",
+  "authors": "mPaaS",
+  "platforms": {
+    "ios": "15.0"
+  },
+  "source": {
+    "http": "https://mpaas-ios.oss-cn-hangzhou.aliyuncs.com/mPaaS-SDK-Public/ARTVC/1_0_0_261210143953.tar.gz"
+  },
+  "vendored_frameworks": "ARTVC.xcframework",
+  "resources": "ARTVC.xcframework/**/*.bundle",
+  "frameworks": [
+    "CoreMotion",
+    "ReplayKit",
+    "SystemConfiguration",
+    "CoreTelephony",
+    "UIKit",
+    "GLKit",
+    "OpenGLES",
+    "CoreMedia",
+    "AVFoundation",
+    "VideoToolbox",
+    "AudioToolbox"
+  ],
+  "preserve_paths": "ARTVC.xcframework/**/*",
+  "requires_arc": true,
+  "xcconfig": {
+    "FRAMEWORK_SEARCH_PATHS": "$(PODS_ROOT)/ARTVC"
+  },
+  "dependencies": {
+    "APMUtils": [],
+    "SocketRocket": [],
+    "APMLogging": [],
+    "mPaas": []
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "name": "AlipayVerifySDK",
+  "version": "1.0.0.261127154121",
+  "summary": "AlipayVerifySDK - 支付宝钱包AlipayVerifySDK类库",
+  "homepage": "https://www.mpaas.com/",
+  "license": "MIT",
+  "authors": "mPaaS",
+  "platforms": {
+    "ios": "15.0"
+  },
+  "source": {
+    "http": "https://mpaas-ios.oss-cn-hangzhou.aliyuncs.com/mPaaS-SDK-Public/AlipayVerifySDK/1_0_0_261127154121.tar.gz"
+  },
+  "vendored_frameworks": "AlipayVerifySDK.framework",
+  "libraries": [
+    "c++",
+    "c++.1",
+    "c++abi"
+  ],
+  "resources": "AlipayVerifySDK.framework/*.bundle",
+  "frameworks": [
+    "WebKit",
+    "Accelerate",
+    "AssetsLibrary",
+    "CoreMotion",
+    "CoreLocation"
+  ],
+  "preserve_paths": "AlipayVerifySDK.framework/*",
+  "requires_arc": true,
+  "xcconfig": {
+    "FRAMEWORK_SEARCH_PATHS": "$(PODS_ROOT)/AlipayVerifySDK"
+  },
+  "dependencies": {
+    "BioAuthAPI": [],
+    "ToygerService": [],
+    "ZolozOpenPlatformBuild": [],
+    "ZolozSensorServices": [],
+    "ZolozUtility": [],
+    "AliyunIdentityManager": [],
+    "APBToygerFacade": [],
+    "BioAuthEngine": []
+  }
+}

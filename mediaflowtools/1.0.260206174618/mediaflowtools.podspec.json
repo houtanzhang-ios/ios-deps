@@ -1,0 +1,22 @@
+{
+  "name": "mediaflowtools",
+  "version": "1.0.260206174618",
+  "summary": "mediaflowtools - 支付宝钱包mediaflowtools类库",
+  "description": "* Detail about this framework.",
+  "homepage": "https://www.mpaas.com/",
+  "license": "MIT",
+  "authors": "mPaaS",
+  "platforms": {
+    "ios": "5.0"
+  },
+  "source": {
+    "http": "https://mpaas-ios.oss-cn-hangzhou.aliyuncs.com/mPaaS-SDK-Public/mediaflowtools/1_0_260206174618.tar.gz"
+  },
+  "preserve_paths": "mediaflowtools.framework/*",
+  "resources": "mediaflowtools.framework/*.bundle",
+  "vendored_frameworks": "mediaflowtools.framework",
+  "requires_arc": true,
+  "xcconfig": {
+    "FRAMEWORK_SEARCH_PATHS": "$(PODS_ROOT)/mediaflowtools"
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "name": "mmgw_pb_api",
+  "version": "1.0.0.260106100940",
+  "summary": "mmgw_pb_api - 支付宝钱包mmgw_pb_api类库",
+  "description": "* Detail about this framework.",
+  "homepage": "https://www.mpaas.com/",
+  "license": "MIT",
+  "authors": "mPaaS",
+  "platforms": {
+    "ios": "5.0"
+  },
+  "source": {
+    "http": "https://mpaas-ios.oss-cn-hangzhou.aliyuncs.com/mPaaS-SDK-Public/mmgw_pb_api/1_0_0_260106100940.tar.gz"
+  },
+  "preserve_paths": "mmgw_pb_api.framework/*",
+  "resources": "mmgw_pb_api.framework/*.bundle",
+  "dependencies": {},
+  "vendored_frameworks": "mmgw_pb_api.framework",
+  "requires_arc": true,
+  "xcconfig": {
+    "FRAMEWORK_SEARCH_PATHS": "$(PODS_ROOT)/mmgw_pb_api"
+  }
+}

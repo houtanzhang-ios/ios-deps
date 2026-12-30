@@ -1,0 +1,16 @@
+{
+  "name": "MPSecNetworkKit",
+  "version": "1.0.0.261207100443",
+  "summary": "MPSecNetworkKit - 支付宝钱包MPSecNetworkKit类库",
+  "homepage": "https://www.mpaas.com/",
+  "license": "MIT",
+  "authors": "mPaaS",
+  "platforms": {
+    "ios": "11.0"
+  },
+  "source": {
+    "http": "https://mpaas-ios.oss-cn-hangzhou.aliyuncs.com/mPaaS-SDK-Public/MPSecNetworkKit/1_0_0_261207100443.tar.gz"
+  },
+  "vendored_frameworks": "iSecNetworkKit.xcframework",
+  "requires_arc": true
+}

@@ -1,0 +1,61 @@
+{
+  "name": "MPCubeNativeEngine",
+  "version": "1.0.0.261128170347",
+  "summary": "mPaaS native miniapp engine assembled from pinned Alipay Cube components",
+  "homepage": "https://www.mpaas.com/",
+  "authors": "mPaaS",
+  "platforms": {
+    "ios": "12.0"
+  },
+  "vendored_libraries": [
+    "NativeEngine/Products/libsk*.a",
+    "Products/libsk*.a",
+    "libsk*.a"
+  ],
+  "libraries": [
+    "c++",
+    "z",
+    "iconv",
+    "sqlite3",
+    "compression",
+    "icucore"
+  ],
+  "resources": [
+    "NativeEngine/Products/*.framework/*.bundle",
+    "Products/*.framework/*.bundle",
+    "*.framework/*.bundle"
+  ],
+  "frameworks": [
+    "UIKit",
+    "Foundation",
+    "JavaScriptCore",
+    "QuartzCore",
+    "CoreGraphics",
+    "CoreText",
+    "CoreImage",
+    "OpenGLES",
+    "Metal",
+    "MetalKit",
+    "ImageIO",
+    "Accelerate",
+    "Photos",
+    "AVFoundation",
+    "AudioToolbox",
+    "VideoToolbox",
+    "Security",
+    "CoreMedia",
+    "MobileCoreServices",
+    "SystemConfiguration",
+    "CoreMotion"
+  ],
+  "requires_arc": true,
+  "dependencies": {
+    "APLog": [],
+    "APMobileFramework": [],
+    "APConfig": []
+  },
+  "source": {
+    "http": "https://mpaas-ios.oss-cn-hangzhou.aliyuncs.com/mPaaS-SDK-Public/MPCubeNativeEngine/1_0_0_261128170347.tar.gz"
+  },
+  "license": "MIT"
+}

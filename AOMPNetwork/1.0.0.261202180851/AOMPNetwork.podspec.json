@@ -1,0 +1,31 @@
+{
+  "name": "AOMPNetwork",
+  "version": "1.0.0.261202180851",
+  "summary": "AOMPNetwork - 支付宝钱包AOMPNetwork类库",
+  "homepage": "https://www.mpaas.com/",
+  "license": "MIT",
+  "authors": "mPaaS",
+  "platforms": {
+    "ios": "5.0"
+  },
+  "source": {
+    "http": "https://mpaas-ios.oss-cn-hangzhou.aliyuncs.com/mPaaS-SDK-Public/AOMPNetwork/1_0_0_261202180851.tar.gz"
+  },
+  "vendored_frameworks": "AOMPNetwork.framework",
+  "resources": "AOMPNetwork.framework/*.bundle",
+  "preserve_paths": "AOMPNetwork.framework/*",
+  "requires_arc": true,
+  "xcconfig": {
+    "FRAMEWORK_SEARCH_PATHS": "$(PODS_ROOT)/AOMPNetwork"
+  },
+  "dependencies": {
+    "APMobileNetwork": [],
+    "APMobileFramework": [],
+    "AriverNebula": [],
+    "AriverNebulaPoseidon": [],
+    "AriverNebulaSDK": [],
+    "AriverNebulaConfig": [],
+    "AriverNebulaNetwork": [],
+    "AriverTinyappService": []
+  }
+}

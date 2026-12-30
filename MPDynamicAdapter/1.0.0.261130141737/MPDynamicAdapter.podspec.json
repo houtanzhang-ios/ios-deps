@@ -1,0 +1,23 @@
+{
+  "name": "MPDynamicAdapter",
+  "version": "1.0.0.261130141737",
+  "summary": "MPDynamicAdapter - MPDynamicAdapter",
+  "homepage": "https://www.mpaas.com/",
+  "license": "MIT",
+  "authors": "mPaaS",
+  "platforms": {
+    "ios": "8.0"
+  },
+  "source": {
+    "http": "https://mpaas-ios.oss-cn-hangzhou.aliyuncs.com/mPaaS-SDK-Public/MPDynamicAdapter/1_0_0_261130141737.tar.gz"
+  },
+  "vendored_frameworks": "MPDynamicAdapter.framework",
+  "preserve_paths": "MPDynamicAdapter.framework/*",
+  "requires_arc": true,
+  "xcconfig": {
+    "FRAMEWORK_SEARCH_PATHS": "$(PODS_ROOT)/MPDynamicAdapter"
+  },
+  "dependencies": {
+    "MPHotpatchSDK": []
+  }
+}

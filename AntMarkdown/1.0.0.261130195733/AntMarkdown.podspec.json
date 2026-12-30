@@ -1,0 +1,19 @@
+{
+  "name": "AntMarkdown",
+  "version": "1.0.0.261130195733",
+  "summary": "Independent AntMarkdown parser and TextKit renderer",
+  "homepage": "https://www.mpaas.com/",
+  "authors": "mPaaS",
+  "platforms": {
+    "ios": "15.0"
+  },
+  "vendored_frameworks": "**/AntMarkdown.xcframework",
+  "frameworks": [
+    "UIKit",
+    "Foundation"
+  ],
+  "source": {
+    "http": "https://mpaas-ios.oss-cn-hangzhou.aliyuncs.com/mPaaS-SDK-Public/AntMarkdown/1_0_0_261130195733.tar.gz"
+  },
+  "license": "MIT"
+}

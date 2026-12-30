@@ -1,0 +1,21 @@
+{
+  "name": "MPUTDID",
+  "version": "1.0.0.261123151031",
+  "summary": "MPUTDID - 支付宝钱包MPUTDID类库",
+  "description": "* Detail about this framework.",
+  "homepage": "https://www.mpaas.com/",
+  "license": "MIT",
+  "authors": "mPaaS",
+  "platforms": {
+    "ios": "15.0"
+  },
+  "source": {
+    "http": "https://mpaas-ios.oss-cn-hangzhou.aliyuncs.com/mPaaS-SDK-Public/MPUTDID/1_0_0_261123151031.tar.gz"
+  },
+  "preserve_paths": "MPUTDID.xcframework/**/*",
+  "vendored_frameworks": "MPUTDID.xcframework",
+  "requires_arc": true,
+  "xcconfig": {
+    "FRAMEWORK_SEARCH_PATHS": "$(PODS_ROOT)/MPUTDID"
+  }
+}

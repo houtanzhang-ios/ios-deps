@@ -1,0 +1,30 @@
+{
+  "name": "GCanvas4Alipay",
+  "version": "1.0.0.261117162106",
+  "summary": "GCanvas for Alipay.",
+  "homepage": "https://www.mpaas.com/",
+  "authors": "mPaaS",
+  "platforms": {
+    "ios": "8.0"
+  },
+  "vendored_frameworks": "GCanvas4Alipay.framework",
+  "libraries": "stdc++",
+  "frameworks": [
+    "Foundation",
+    "UIKit",
+    "GLKit",
+    "CoreMedia",
+    "AVFoundation"
+  ],
+  "requires_arc": true,
+  "source": {
+    "http": "https://mpaas-ios.oss-cn-hangzhou.aliyuncs.com/mPaaS-SDK-Public/GCanvas4Alipay/1_0_0_261117162106.tar.gz"
+  },
+  "pod_target_xcconfig": {
+    "OTHER_CFLAGS": "-DIOS"
+  },
+  "user_target_xcconfig": {
+    "FRAMEWORK_SEARCH_PATHS": "'$(PODS_ROOT)/GCanvas4Alipay'"
+  },
+  "license": "MIT"
+}

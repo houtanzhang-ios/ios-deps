@@ -1,0 +1,28 @@
+{
+  "name": "APA11yTestBase",
+  "version": "1.0.0.251017164016",
+  "summary": "APA11yTestBase - 支付宝钱包APA11yTestBase类库",
+  "homepage": "https://www.mpaas.com/",
+  "license": "MIT",
+  "authors": "mPaaS",
+  "platforms": {
+    "ios": "5.0"
+  },
+  "source": {
+    "http": "https://mpaas-ios.oss-cn-hangzhou.aliyuncs.com/mPaaS-SDK-Public/APA11yTestBase/1_0_0_251017164016.tar.gz"
+  },
+  "vendored_frameworks": "APA11yTestBase.framework",
+  "resources": "APA11yTestBase.framework/*.bundle",
+  "frameworks": [
+    "WebKit",
+    "JavaScriptCore"
+  ],
+  "preserve_paths": "APA11yTestBase.framework/*",
+  "requires_arc": true,
+  "dependencies": {
+    "mPaas": []
+  },
+  "xcconfig": {
+    "FRAMEWORK_SEARCH_PATHS": "$(PODS_ROOT)/APA11yTestBase"
+  }
+}

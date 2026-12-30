@@ -1,0 +1,26 @@
+{
+  "name": "APMHevc",
+  "version": "1.0.0.261130184127",
+  "summary": "APMHevc - 支付宝钱包APMHevc类库",
+  "description": "* Detail about this framework.",
+  "homepage": "https://www.mpaas.com/",
+  "license": "MIT",
+  "authors": "mPaaS",
+  "platforms": {
+    "ios": "5.0"
+  },
+  "source": {
+    "http": "https://mpaas-ios.oss-cn-hangzhou.aliyuncs.com/mPaaS-SDK-Public/APMHevc/1_0_0_261130184127.tar.gz"
+  },
+  "preserve_paths": "APMHevc.xcframework/**/*",
+  "resources": "APMHevc.xcframework/**/*.bundle",
+  "dependencies": {
+    "APMUtils": [],
+    "libCVEngine": []
+  },
+  "vendored_frameworks": "APMHevc.xcframework",
+  "requires_arc": true,
+  "xcconfig": {
+    "FRAMEWORK_SEARCH_PATHS": "$(PODS_ROOT)/APMHevc"
+  }
+}

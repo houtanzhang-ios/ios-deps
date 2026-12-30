@@ -1,0 +1,28 @@
+{
+  "name": "TianYan",
+  "version": "1.0.0.261130141114",
+  "summary": "TianYan - 支付宝钱包TianYan类库",
+  "homepage": "https://www.mpaas.com/",
+  "license": "MIT",
+  "authors": "mPaaS",
+  "platforms": {
+    "ios": "5.0"
+  },
+  "source": {
+    "http": "https://mpaas-ios.oss-cn-hangzhou.aliyuncs.com/mPaaS-SDK-Public/TianYan/1_0_0_261130141114.tar.gz"
+  },
+  "vendored_frameworks": "TianYan.framework",
+  "resources": "TianYan.framework/*.bundle",
+  "frameworks": [
+    "Webkit",
+    "CoreMotion"
+  ],
+  "preserve_paths": "TianYan.framework/*",
+  "requires_arc": true,
+  "xcconfig": {
+    "FRAMEWORK_SEARCH_PATHS": "$(PODS_ROOT)/TianYan"
+  },
+  "dependencies": {
+    "mPaas": []
+  }
+}

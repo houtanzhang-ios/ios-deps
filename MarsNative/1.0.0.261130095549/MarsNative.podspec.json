@@ -1,0 +1,25 @@
+{
+  "name": "MarsNative",
+  "version": "1.0.0.261130095549",
+  "summary": "MarsNative - 支付宝钱包MarsNative类库",
+  "homepage": "https://www.mpaas.com/",
+  "license": "MIT",
+  "authors": "mPaaS",
+  "platforms": {
+    "ios": "5.0"
+  },
+  "source": {
+    "http": "https://mpaas-ios.oss-cn-hangzhou.aliyuncs.com/mPaaS-SDK-Public/MarsNative/1_0_0_261130095549.tar.gz"
+  },
+  "vendored_frameworks": "MarsNative.framework",
+  "resources": "MarsNative.framework/*.bundle",
+  "preserve_paths": "MarsNative.framework/*",
+  "requires_arc": true,
+  "xcconfig": {
+    "FRAMEWORK_SEARCH_PATHS": "$(PODS_ROOT)/MarsNative"
+  },
+  "dependencies": {
+    "APMobileFramework": [],
+    "mPaas": []
+  }
+}

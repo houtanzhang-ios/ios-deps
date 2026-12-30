@@ -1,0 +1,29 @@
+{
+  "name": "AriverDevice",
+  "version": "1.0.0.261203142207",
+  "summary": "AriverDevice - 支付宝钱包AriverDevice类库",
+  "description": "* Detail about this framework.",
+  "homepage": "https://www.mpaas.com/",
+  "license": "MIT",
+  "authors": "mPaaS",
+  "platforms": {
+    "ios": "8.0"
+  },
+  "source": {
+    "http": "https://mpaas-ios.oss-cn-hangzhou.aliyuncs.com/mPaaS-SDK-Public/AriverDevice/1_0_0_261203142207.tar.gz"
+  },
+  "prefix_header_file": "SupportingFiles/AriverDevice-Prefix.pch",
+  "exclude_files": "Classes/Exclude",
+  "preserve_paths": "AriverDevice.xcframework/**/*",
+  "header_dir": "AriverDevice",
+  "dependencies": {
+    "AriverKernel": [],
+    "AriverApp": [],
+    "AriverDeviceCore": []
+  },
+  "vendored_frameworks": "AriverDevice.xcframework",
+  "requires_arc": true,
+  "xcconfig": {
+    "FRAMEWORK_SEARCH_PATHS": "$(PODS_ROOT)/AriverDevice"
+  }
+}
